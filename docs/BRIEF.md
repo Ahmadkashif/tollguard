@@ -1,14 +1,14 @@
 # Customer brief: P20 Production Hardening (Tollguard)
 
-From `learning/research_notes/project-customer-briefs.md`, written 22 Dec 2026 around the user's pick. Page: https://claude.ai/artifact/QxpTtjo35z6ZncwyL9KsLu
+Written 22 Dec 2026. The customer problem was picked from a research vault of real-world problems; this brief aims the build at it.
 
 **Scope:** Small add-on
 
 **Customer:** Small hosted-voice and UCaaS providers and their small-business customers
 
-**Their pain:** "SIP credentials guessed on Friday night; premium-rate calls all weekend; a bill we can't pass on."
+**The problem, as the customer would put it** (a paraphrase from research notes, not a quote from a real person): "SIP credentials guessed on Friday night; premium-rate calls all weekend; a bill we can't pass on."
 
-**Evidence:** Line backed by a URL. Vault entry `niches/telecom-resellers/smb-hosted-voice-ucaas/fix.md` in `~/Desktop/code/problem-discovery-index/problem-index/`.
+**Evidence:** Line backed by a URL. Research vault entry `niches/telecom-resellers/smb-hosted-voice-ucaas/fix.md`.
 
 ## What changes in the build
 
@@ -27,7 +27,7 @@ Simulated dollars spent before the block, and seconds from the first fraudulent 
 
 > Toll fraud hits on Friday night because nobody is watching, so my spend alarm blocks the calls instead of just paging someone.
 
-## Before saying it in public
+## Limits and guardrails
 
 - Attack only your own local stack, with mock rates and fake numbers.
 - The $38.95B is the CFCA's 2023 figure as quoted on a TransUnion blog. Cite it that way.
