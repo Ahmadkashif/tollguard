@@ -1,0 +1,8 @@
+P20 drill B, drawn 23 Dec 2026 by the orchestrator with secrets.SystemRandom, uniform inside worker 4's stated ranges.
+accounts: 19
+seconds_between_guesses_per_account: 70
+calls_at_once_per_account: 2
+premium_rate: B (+08, 3.00/min)
+seed: 995606375
+master: 1cc38e2e8ccdd94dcc83c188c9d1815e
+Rule: any other field in drill_b.yaml is drawn uniformly from its stated range with random.Random(master), in the order the schema lists the fields.
