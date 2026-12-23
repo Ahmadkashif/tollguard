@@ -1,0 +1,115 @@
+# Tollguard. Every published port is on 127.0.0.1. Start it with ./vl -m p20_production up
+name: p20-tollguard
+
+x-limits: &limits
+  cpuset: "${CORES:-0-7}"
+  cpu_shares: 128                 # low priority: other work on this machine goes first
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  restart: "no"
+  logging: {driver: json-file, options: {max-size: 5m, max-file: "1"}}
+
+x-threads: &threads {OMP_NUM_THREADS: "4", MKL_NUM_THREADS: "4", OPENBLAS_NUM_THREADS: "4"}
+
+services:
+  redis:
+    <<: *limits
+    image: redis:8.8.6-alpine@sha256:87f79724647cd38fd69a2d9fd3ddc0b5f4e0957e2357fa2e1484b1b1ae9ea8ce
+    command: [redis-server, --save, "", --appendonly, "no", --maxmemory, 32mb]
+    user: "999:1000"
+    mem_limit: 64m
+    networks: [inside]
+    healthcheck: {test: [CMD, redis-cli, ping], interval: 5s, timeout: 3s, retries: 5}
+
+  registrar:
+    <<: *limits
+    build: {context: ., dockerfile: agent.Dockerfile, target: drill, network: default}
+    image: p20-tollguard/drill:1
+    command: [python, -m, p20_production.stack.service]
+    environment:
+      DRILL: ${DRILL:-a}
+      DRILL_SEED: ${DRILL_SEED:-}
+      DEFENCE: ${DEFENCE:-all}
+      BLOCK_BY: ${BLOCK_BY:-gateway}
+      EVENTS: ${EVENTS:-}
+      REDIS_URL: redis://redis:6379/0
+    volumes: &code
+      - ../p20_production:/work/p20/p20_production:ro
+      - ../p20_production/outputs:/work/p20/p20_production/outputs:rw
+    tmpfs: [/tmp:size=8m]
+    mem_limit: 128m
+    networks: [inside]
+    depends_on: {redis: {condition: service_healthy}}
+    healthcheck: {test: [CMD, python, -c, "import urllib.request as u; u.urlopen('http://127.0.0.1:8001/ready', timeout=2)"], interval: 5s, timeout: 4s, retries: 6}
+
+  drill:                          # the attacker and the customers. It shares the registrar's 127.0.0.1 and has no network of its own
+    <<: *limits
+    profiles: [drill]
+    image: p20-tollguard/drill:1
+    command: [python, -m, p20_production.stack.client]
+    environment: {DRILL: "${DRILL:-a}", DRILL_SEED: "${DRILL_SEED:-}"}
+    network_mode: service:registrar
+    volumes: *code
+    tmpfs: [/tmp:size=8m]
+    mem_limit: 128m
+    depends_on: {registrar: {condition: service_healthy}}
+
+  prometheus:
+    <<: *limits
+    image: prom/prometheus:v3.17.0@sha256:d186bac2228c7c13e8e5f882c19239eaea083061282dc8e9586450fcea049bc9
+    command: [--config.file=/etc/prometheus/prometheus.yml, --storage.tsdb.path=/prometheus, --storage.tsdb.retention.time=6h]
+    volumes: ["./prometheus.yml:/etc/prometheus/prometheus.yml:ro"]
+    tmpfs: ["/prometheus:size=128m,uid=65534,gid=65534"]
+    mem_limit: 320m
+    networks: [inside, door]
+    ports: ["127.0.0.1:${PROMETHEUS_PORT:-9020}:9090"]
+
+  grafana:
+    <<: *limits
+    image: grafana/grafana:13.0.16@sha256:343f1c8f6d343d50682e44cdf46caeb8bbd092af06853e60246f6a48ad967657
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_AUTH_DISABLE_LOGIN_FORM: "true"
+      GF_AUTH_BASIC_ENABLED: "false"
+      GF_SECURITY_DISABLE_INITIAL_ADMIN_CREATION: "true"
+      GF_SECURITY_DISABLE_GRAVATAR: "true"
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+      GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES: "false"
+      GF_ANALYTICS_FEEDBACK_LINKS_ENABLED: "false"
+      GF_NEWS_NEWS_FEED_ENABLED: "false"
+      GF_PLUGINS_PREINSTALL_DISABLED: "true"
+      GF_PLUGINS_PREINSTALL_AUTO_UPDATE: "false"
+      GF_PLUGINS_PLUGIN_ADMIN_ENABLED: "false"
+      GF_PLUGINS_PUBLIC_KEY_RETRIEVAL_DISABLED: "true"
+      GF_SNAPSHOTS_EXTERNAL_ENABLED: "false"
+      GF_UNIFIED_ALERTING_MIN_INTERVAL: 10s
+      GF_DASHBOARDS_MIN_REFRESH_INTERVAL: 5s
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /etc/tollguard/dashboards/fraud.json
+      GF_LOG_LEVEL: warn
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/etc/tollguard/dashboards:ro
+    tmpfs: ["/var/lib/grafana:size=64m,uid=472,gid=0", "/tmp:size=16m", "/var/log/grafana:size=8m,uid=472,gid=0"]
+    mem_limit: 512m
+    networks: [inside, door]
+    ports: ["127.0.0.1:${GRAFANA_PORT:-3020}:3000"]
+    depends_on: [prometheus]
+
+  jaeger:
+    <<: *limits
+    image: jaegertracing/jaeger:2.23.0@sha256:1d157a0fa25fb0e1588427522031bce7aad80152800df62772511b8b4916140e
+    command: [--config, /etc/jaeger/jaeger.yaml]
+    volumes: ["./jaeger.yaml:/etc/jaeger/jaeger.yaml:ro"]
+    tmpfs: [/tmp:size=8m]
+    mem_limit: 256m
+    networks: [inside, door]
+    ports: ["127.0.0.1:${JAEGER_PORT:-16020}:16686"]
+
+networks:
+  inside:
+    internal: true                # Docker gives this network no way out
+  door:                           # only for the pages the owner opens. No address translation, so no way back in for a reply
+    driver_opts: {com.docker.network.bridge.enable_ip_masquerade: "false"}

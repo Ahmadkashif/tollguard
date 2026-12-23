@@ -1,0 +1,38 @@
+# The second arm: the same spend limit as a Grafana alert that calls the gateway back.
+# The gateway obeys it only when it was started with --block-by grafana. Otherwise the alert only shows.
+apiVersion: 1
+contactPoints:
+  - orgId: 1
+    name: gateway
+    receivers:
+      - uid: gateway
+        type: webhook
+        settings: {url: "http://registrar:8001/alert", httpMethod: POST}
+policies:
+  - orgId: 1
+    receiver: gateway
+    group_by: ["account"]
+    group_wait: 0s
+    group_interval: 5s
+    repeat_interval: 1h
+groups:
+  - orgId: 1
+    name: spend
+    folder: tollguard
+    interval: 10s
+    rules:
+      - uid: spend-limit
+        title: Spend over the limit
+        condition: over
+        for: 0s
+        noDataState: OK
+        execErrState: Error
+        labels: {rule: spend}
+        data:
+          - refId: spend
+            relativeTimeRange: {from: 60, to: 0}
+            datasourceUid: prometheus
+            model: {refId: spend, instant: true, expr: tollguard_spend_dollars}
+          - refId: over
+            datasourceUid: __expr__
+            model: {refId: over, type: threshold, expression: spend, conditions: [{evaluator: {type: gt, params: [10]}}]}

@@ -2,6 +2,8 @@
 
     ./vl -m p20_production drill --name a            the fraud drill, live, on this machine only
     ./vl -m p20_production drill --name a --defence none|lockout|limits|alarm|provider|all
+    ./vl -m p20_production up | down                 the containers. Pages: Grafana 3020, Prometheus 9020, Jaeger 16020
+    ./vl -m p20_production stack-drill --name a --block-by gateway|grafana   the drill in containers
     ./vl -m p20_production weekend                   the same code on a simulated clock, Friday to Monday
     ./vl -m p20_production finish-b --sealed <file>  make drill_b.yaml from the sealed values
 """
@@ -73,6 +75,34 @@ def weekend(args) -> int:
     return 0
 
 
+def up(args) -> int:
+    from p20_production.stack import control
+    control.up()
+    print("up: " + ", ".join(control.running()) + "\nGrafana http://127.0.0.1:3020  Prometheus http://127.0.0.1:9020  Jaeger http://127.0.0.1:16020")
+    return 0
+
+
+def down(args) -> int:
+    from p20_production.stack import control
+    control.down()
+    print("down. The images are still here")
+    return 0
+
+
+def stack_drill(args) -> int:
+    from p20_production.fraud import drill as drills
+    from p20_production.fraud.score import score
+    from p20_production.stack import control
+    from p20_production.stack.service import layers_from
+    seed, load = drills.Drill.load(args.name).seed if args.seed is None else args.seed, os.getloadavg()[0]
+    file = args.save or f"stack_{args.name}_{args.block_by}.jsonl"
+    events = control.drill(args.name, args.seed, args.defence, args.block_by, file)
+    limits = Limits.load(layers=layers_from(args.defence, args.block_by))
+    print(f"In containers. The block comes from the {args.block_by}. Load after {os.getloadavg()[0]:.1f}")
+    print_score({"drill": args.name, "seed": seed, "layers": limits.layers, "load": round(load, 1)} | score(events), limits)
+    return 0
+
+
 def finish_b(args) -> int:
     from p20_production.fraud.draw import write
     print(f"wrote {write(Path(args.sealed)).name}")
@@ -81,7 +111,7 @@ def finish_b(args) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser(prog="p20_production", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    commands = {"drill": drill, "weekend": weekend, "finish-b": finish_b}
+    commands = {"drill": drill, "weekend": weekend, "finish-b": finish_b, "up": up, "down": down, "stack-drill": stack_drill}
     parser.add_argument("command", choices=commands)
     parser.add_argument("--name", default="a", help="drill: a, or b once it is unsealed")
     parser.add_argument("--defence", default="all", help=f"none, all, or any of {', '.join(LAYERS)}, joined by commas")
@@ -94,6 +124,7 @@ def main() -> int:
     parser.add_argument("--provider-limit", type=float)
     parser.add_argument("--finished-only", action="store_true", help="the fault: count only finished calls")
     parser.add_argument("--premium-off", action="store_true", help="nobody may call abroad")
+    parser.add_argument("--block-by", choices=("gateway", "grafana"), default="gateway", help="stack-drill: who sets the block")
     parser.add_argument("--state", help="drill: keep the guard's memory in this file")
     parser.add_argument("--arm", help="weekend: one row only, such as none or all. All six take about 6 minutes")
     parser.add_argument("--hours", type=float, help="weekend: a shorter one")

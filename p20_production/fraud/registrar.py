@@ -34,7 +34,6 @@ class Registrar(asyncio.DatagramProtocol):
         self.accounts, self.guard, self.now, self.on_event = accounts, guard, now, on_event
         self.nonces: dict[str, float] = {}
         self.replies: OrderedDict[tuple, bytes] = OrderedDict()
-        self.phones: dict[str, tuple[Address, sip.Message]] = {}      # call id -> who to tell when the call is ended here
         self.transport: asyncio.DatagramTransport | None = None
         self.ticker: asyncio.Task | None = None
 
@@ -118,7 +117,8 @@ class Registrar(asyncio.DatagramProtocol):
             self._tell("call refused", **about)
             return message.reply(429 if decision.reason.startswith("too many") else 403)
         self.guard.call_started(call_id, account, decision, now)
-        self.phones[call_id] = (address, message)
+        self.guard.state["live"][call_id] |= {"phone": list(address), "from": message.headers["From"]}     # kept with the spend, so a restarted gateway can still hang up
+        self.guard.save()
         rate = rate_for(decision.number)
         self._tell("call", **about, always=decision.always, rate=rate.name if rate else "free")
         return message.reply(200)
@@ -126,10 +126,10 @@ class Registrar(asyncio.DatagramProtocol):
     def _end(self, call_id: str, by: str) -> bool:
         if call_id not in self.guard.state["live"]:
             return False
-        account = self.guard.state["live"][call_id]["account"]
+        call = self.guard.state["live"][call_id]
+        account, source = call["account"], call["phone"][0]
         dollars = self.guard.call_ended(call_id, self.now())
-        address, _ = self.phones.pop(call_id, (("unknown", 0), None))
-        self._tell("call ended", account=account, source=address[0], call=call_id, by=by, dollars=round(dollars, 6))
+        self._tell("call ended", account=account, source=source, call=call_id, by=by, dollars=round(dollars, 6))
         return True
 
     # [S8] Four times a second: is anybody over the limit? Then block, and end the calls that are still running.
@@ -140,10 +140,9 @@ class Registrar(asyncio.DatagramProtocol):
 
     def end_blocked(self) -> None:
         for call_id in self.guard.must_end():
-            address, message = self.phones.get(call_id, (None, None))
+            call = self.guard.state["live"][call_id]
             self._end(call_id, "block")
-            if address:
-                self.transport.sendto(sip.Message("BYE", message.headers["From"], headers={"Call-ID": call_id, "CSeq": "1 BYE"}).bytes(), address)
+            self.transport.sendto(sip.Message("BYE", call["from"], headers={"Call-ID": call_id, "CSeq": "1 BYE"}).bytes(), tuple(call["phone"]))
 
     async def _watch(self) -> None:
         while True:

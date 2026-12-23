@@ -341,3 +341,12 @@ Where this section differs from a to k, this section wins.
 6. **Seen while tuning.** Call limits don't lower the loss once the alarm is on. They make the block later (67.8 s against 24.5 s), because the same 10 dollars take longer to spend. So seconds alone are a poor score. Dollars come first.
 7. **The seconds in drill A follow from the settings:** three calls at 3 dollars a minute reach 10 dollars after about 67 s. The live run shows that the code does what the arithmetic says.
 8. **Not tuned on B:** while writing the code I ran nothing with drill B's shape except one unit test, which only checks that the file is read. It uses the lowest end of every range.
+9. **Drill A was run live twice while tuning.** The first run gave 10.01 dollars and 67.7 s. Then I changed the scoring and the log format, and ran it again: 10.03 dollars and 67.9 s. Only the second is saved. Both are tuning runs.
+
+## n. Changed after the freeze and before drill B was seen (23 Dec 2026)
+
+1. **One bug in a frozen file was fixed:** `fraud/registrar.py`. After a crash, the gateway still knew the spend but not the phone's address. A block then closed the books and never hung up. The address is now kept beside the spend. A new test covers it. Drill A gives the same result as before on the simulated clock. `freeze.sha256` was made again.
+2. **The official run of B is in containers,** with the gateway's own block. It runs once, live, with the file's own seed.
+3. **What else runs live, once each:** B without the provider limit, and B with the Grafana alert in place of the gateway's own alarms. Drill A gets 5 live runs for each arm.
+4. **B's 4 other seeds run on the simulated clock,** not live as section m says, and the deck will label them so. B can last up to an hour a run. This was decided without knowing how long it will be.
+5. **Tuning runs in containers, drill A:** 10.01 dollars and 67.75 s with the gateway's block, 13.74 dollars and 92.6 s with the Grafana alert.

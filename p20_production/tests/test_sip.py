@@ -117,3 +117,25 @@ def test_a_phone_lives_on_this_machine_and_talks_only_to_the_test_registrar():
             transport.close()
     with pytest.raises(RuntimeError, match="not the test registrar"):
         asyncio.run(other_server())
+
+
+def test_a_registrar_that_crashed_still_hangs_up_the_call_from_before(tmp_path):
+    from p20_production.fraud.guard import FileStore
+
+    async def work():
+        store, events, accounts = FileStore(tmp_path / "guard.json"), [], accounts_from({"1001": "right"})
+        first = Registrar(accounts, Guard(Limits.load(), store))
+        port = await first.start()
+        phone = await _phone().open(port)
+        call = asyncio.create_task(phone.call("+08000001", 5.0))
+        await asyncio.sleep(0.3)
+        await first.stop(); await asyncio.sleep(0.05)   # its own memory is gone. Only the file is left
+        second = Registrar(accounts, Guard(Limits.load(), store), on_event=events.append)
+        await second.start(port)
+        second.guard.block("1001", second.now())
+        result = await asyncio.wait_for(call, 2.0)
+        phone.close()
+        await second.stop()
+        return result, events
+    result, events = asyncio.run(work())
+    assert result == (200, True) and [e["kind"] for e in events] == ["call ended"] and events[0]["by"] == "block"
