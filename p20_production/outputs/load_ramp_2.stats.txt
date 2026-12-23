@@ -1,0 +1,9 @@
+p20-tollguard-load-run-cbcf90e3b1db 3.29% 79.89MiB / 700MiB
+p20-tollguard-agent-1 38.22% 1.159GiB / 2.441GiB
+p20-tollguard-front-1 0.30% 46.36MiB / 128MiB
+p20-tollguard-grafana-1 0.36% 159.3MiB / 512MiB
+p20-tollguard-registrar-1 0.17% 46.89MiB / 128MiB
+p20-tollguard-prometheus-1 0.18% 91.25MiB / 320MiB
+p20-tollguard-jaeger-1 0.03% 20.73MiB / 256MiB
+p20-tollguard-redis-1 0.15% 7.848MiB / 64MiB
+load 3.64, 11081 MB available, 23:43:13
