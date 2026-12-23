@@ -1,0 +1,5 @@
+open files of the agent, one core, before any call
+{'no socket': 8, 'other None': 2, 'listening': 2}
+60 calls          60      60       66   11784   16005   18226           59 ms  "failed": 8, "ended": 39, "time limit": 13 <- generator
+after 60 calls at once, everybody gone
+{'no socket': 8, 'other None': 2, 'listening': 2, 'to redis': 27, "other (8002, 45000, '01')": 1, "other (56994, 4318, '01')": 1}

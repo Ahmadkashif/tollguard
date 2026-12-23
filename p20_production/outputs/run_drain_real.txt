@@ -1,0 +1,4 @@
+SIGTERM to the real worker, 40 s into a real call
+   SIGTERM sent 03:08:21
+the call ended: connected, after 112.0 s. Waits for an answer: median 907 ms, worst 990 ms, on 8 logical CPUs that share physical cores with other work
+   exit code 0, still running: false

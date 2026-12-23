@@ -1,0 +1,21 @@
+ESTIMATE. List prices from P18's table and api.linode.com/v4/linode/types, read on 23 Dec 2026.
+Usage: P18's 30 saved test calls. Nobody was paid and no account was opened.
+
+  Phone call in, local number                0.0085 dollars a minute
+  Media Streams                              0.0044 dollars a minute
+  Call recording                             0.0025 dollars a minute
+  Speech to text, Nova-3, streaming          0.0048 dollars a minute
+  Text to speech, Aura-2                     0.0133 dollars a minute
+  Language model in, Claude Haiku 5.5        0.0006 dollars a minute
+  Language model out, Claude Haiku 5.5       0.0001 dollars a minute
+  together                                   0.0342
+
+Own servers: 5 calls on each, measured on this shared CPU only. 144 dollars a month each, never fewer than 2.
+
+ minutes a month   services only    own speech   servers
+           1,000              34           304         2
+          10,000             342           448         2
+         100,000           3,417         2,179         4
+
+own speech stays cheaper from about 16,000 minutes a month
+Left out: the people who keep servers running at night, and any difference in how good the speech is.
