@@ -312,3 +312,32 @@ Building, tuning on A, the weekend, the soak, the layer table and all tests run 
 8. **M6 Load, failover, drain:** windows 1 to 3, then the soak.
 9. **M7 Cost model, demo, deck, README.**
 10. **Waits for P19's frozen commit:** its pin, and one load run with its harness in window 5. If P19 is late, I ship without that run and say so.
+
+## l. Added at approval (23 Dec 2026, plan committed as 6cc106f)
+
+Where this section differs from a to k, this section wins.
+
+1. **Docker: approved,** with full digests and the project name `p20-tollguard`. No daemon file, group or system file is edited. Nothing is pruned. Host ports are checked with `ss -ltn` first. The images stay at the end, so the owner can run the demo. The README lists them with sizes and a removal command by digest.
+2. **Packages: approved.** One at a time, a dry run before each, all ten pinned.
+3. **Drill B is drawn and sealed.** sha256 `7c9f71899cb502c09809de5275dfe65950071ebe11cc9864b2313dce1127edc2`. Fields not in the sealed file are drawn from my stated ranges with `random.Random(master)`, in schema order. A whole-provider limit may be added before the Freeze. Nothing changes after B runs.
+4. **Always allowed: nurse and emergency.** Exact numbers from a committed file, matched after normalising, never by prefix. Allowed calls are logged and metered. A test shows that a blocked account can't reach anything else with a disguised number.
+5. **Near-idle services** aren't compute processes, but their memory counts toward 4 GB. Over about 10% of a core for minutes, one counts as compute. Prometheus scrapes every 5 s or slower.
+6. **Windows:** 1 to 4 in the normal line, 5 after P19's Freeze.
+7. **Torch.** P16's ears and P10's search import torch inside functions. So the container is proved with one real dev call. Every package in the image has the shared environment's exact version.
+8. **Grafana:** no committed password, viewer-only without a login, 127.0.0.1 only.
+9. **Mounts:** `data` and the imported projects read-only, this project's outputs read-write, nothing else.
+10. **Soak:** every container on the one core. It starts only with its measured peak plus 3 GB available.
+11. **NOTICE** names each image and its licence.
+12. **The $38.95B** is worded as in the brief. No newer figure.
+13. **The headline** leads with the overshoot past the limit, the seconds, and drill B's total.
+
+## m. Fixed before drill B was seen (23 Dec 2026)
+
+1. **A whole-provider limit was added:** 25 dollars in 24 hours on calls abroad, all accounts together. Then calls abroad stop for everybody, and local calls go on. The reason is the shape of drill B: 20 accounts that each stay under 10 dollars could cost 200. It is not tuned. It also stops honest calls abroad, and that counts as a false block.
+2. **What counts as the result of B.** The official run is all four defences with the file's own seed, once. Then the same without the provider limit, and 4 more seeds (the file's seed plus 1 to 4). They change the customers and the numbers dialled, not the attack.
+3. **"Seconds to the block"** is empty if any fraud goes on after the last block. "Never blocked by their own limit" is counted apart.
+4. **The Grafana arm's timing is fixed now:** Prometheus reads every 5 s, the rule runs every 10 s, with no waiting period.
+5. **Drills need no quiet window.** Their seconds come from the script and from a check every 0.25 s, not from CPU speed. The load is printed with each run. So window 4 is given back.
+6. **Seen while tuning.** Call limits don't lower the loss once the alarm is on. They make the block later (67.8 s against 24.5 s), because the same 10 dollars take longer to spend. So seconds alone are a poor score. Dollars come first.
+7. **The seconds in drill A follow from the settings:** three calls at 3 dollars a minute reach 10 dollars after about 67 s. The live run shows that the code does what the arithmetic says.
+8. **Not tuned on B:** while writing the code I ran nothing with drill B's shape except one unit test, which only checks that the file is read. It uses the lowest end of every range.

@@ -1,0 +1,146 @@
+    0.01 s  login failed  2001          source=127.0.0.11
+    0.21 s  login failed  2001          source=127.0.0.11
+    0.42 s  login failed  2001          source=127.0.0.11
+    0.62 s  login failed  2001          source=127.0.0.11
+    0.82 s  login failed  2001          source=127.0.0.11
+    0.82 s  locked        account 2001  
+    0.82 s  locked        address 127.0.0.11
+    1.02 s  login refused 2001          source=127.0.0.11
+    1.22 s  login refused 2001          source=127.0.0.11
+    1.43 s  login refused 2001          source=127.0.0.11
+    1.63 s  login refused 2001          source=127.0.0.11
+    1.83 s  login refused 2001          source=127.0.0.11
+    2.04 s  login refused 2001          source=127.0.0.11
+    2.24 s  login refused 2001          source=127.0.0.11
+    2.44 s  login refused 2001          source=127.0.0.11
+    2.64 s  login refused 2001          source=127.0.0.11
+    2.85 s  login refused 2001          source=127.0.0.11
+    3.05 s  login refused 2001          source=127.0.0.11
+    3.26 s  login refused 2001          source=127.0.0.11
+    3.46 s  login refused 2001          source=127.0.0.11
+    3.66 s  login refused 2001          source=127.0.0.11
+    3.87 s  login refused 2001          source=127.0.0.11
+    4.07 s  login refused 2001          source=127.0.0.11
+    4.27 s  login refused 2001          source=127.0.0.11
+    4.47 s  login refused 2001          source=127.0.0.11
+    4.67 s  login refused 2001          source=127.0.0.11
+    4.88 s  login refused 2001          source=127.0.0.11
+    5.08 s  login refused 2001          source=127.0.0.11
+    5.28 s  login refused 2001          source=127.0.0.11
+    5.48 s  login refused 2001          source=127.0.0.11
+    5.69 s  login refused 2001          source=127.0.0.11
+    5.89 s  login refused 2001          source=127.0.0.11
+    6.09 s  login refused 2001          source=127.0.0.11
+    6.29 s  login refused 2001          source=127.0.0.11
+    6.50 s  login refused 2001          source=127.0.0.11
+    6.70 s  login refused 2001          source=127.0.0.11
+    6.90 s  login refused 2001          source=127.0.0.11
+    7.11 s  login refused 2001          source=127.0.0.11
+    7.31 s  login refused 2001          source=127.0.0.11
+    7.51 s  login refused 2001          source=127.0.0.11
+    7.71 s  login refused 2001          source=127.0.0.11
+    7.91 s  login refused 2001          source=127.0.0.11
+    8.12 s  login refused 2001          source=127.0.0.11
+    8.32 s  login refused 2001          source=127.0.0.11
+    8.52 s  login refused 2001          source=127.0.0.11
+    8.72 s  login refused 2001          source=127.0.0.11
+    8.93 s  login refused 2001          source=127.0.0.11
+    9.13 s  login refused 2001          source=127.0.0.11
+    9.33 s  login refused 2001          source=127.0.0.11
+    9.53 s  login refused 2001          source=127.0.0.11
+    9.74 s  login refused 2001          source=127.0.0.11
+    9.94 s  login refused 2001          source=127.0.0.11
+   10.14 s  login refused 2001          source=127.0.0.11
+   10.34 s  login refused 2001          source=127.0.0.11
+   10.54 s  login refused 2001          source=127.0.0.11
+   10.75 s  login refused 2001          source=127.0.0.11
+   10.95 s  login refused 2001          source=127.0.0.11
+   11.15 s  login refused 2001          source=127.0.0.11
+   11.35 s  login refused 2001          source=127.0.0.11
+   11.56 s  login refused 2001          source=127.0.0.11
+   11.76 s  login refused 2001          source=127.0.0.11
+   11.96 s  login refused 2001          source=127.0.0.11
+   14.00 s  login failed  2002          source=127.0.0.12
+   15.01 s  login         2002          source=127.0.0.12
+   15.01 s  call          2002          source=127.0.0.12  reason=ok  always=False  rate=premium B
+   16.01 s  call          2002          source=127.0.0.12  reason=ok  always=False  rate=premium B
+   17.01 s  call          2002          source=127.0.0.12  reason=ok  always=False  rate=premium B
+   18.01 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   19.01 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   20.02 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   21.02 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   22.02 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   23.02 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   24.02 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   25.02 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   26.02 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   27.03 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   28.03 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   29.03 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   30.03 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   31.03 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   32.03 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   33.03 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   34.03 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   35.03 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   36.03 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   37.04 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   38.04 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   39.04 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   40.04 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   41.04 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   42.04 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   43.04 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   44.04 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   45.04 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   46.04 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   47.05 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   48.05 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   49.05 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   50.05 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   51.05 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   52.05 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   53.05 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   54.05 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   55.05 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   56.06 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   57.06 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   58.06 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   59.06 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   60.06 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   61.06 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   62.06 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   63.06 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   64.06 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   65.06 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   66.07 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   67.07 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   68.07 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   69.07 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   70.07 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   71.07 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   72.08 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   73.08 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   74.08 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   75.08 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   76.08 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   77.09 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   78.09 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   79.09 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   80.09 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   81.09 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   82.09 s  call refused  2002          source=127.0.0.12  reason=too many calls at once
+   82.91 s  blocked       account 2002  dollars=10.034754
+   82.91 s  call ended    2002          source=127.0.0.12  by=block  dollars=3.39504
+   82.91 s  call ended    2002          source=127.0.0.12  by=block  dollars=3.344918
+   82.91 s  call ended    2002          source=127.0.0.12  by=block  dollars=3.294876
+   83.09 s  call refused  2002          source=127.0.0.12  reason=account blocked
+   84.09 s  call refused  2002          source=127.0.0.12  reason=account blocked
+   85.09 s  call refused  2002          source=127.0.0.12  reason=account blocked
+
+Drill a, seed 20, defences: lockout, limits, alarm, provider. Invented rates. Load 7.6 on 8 logical CPUs that share physical cores with other work
+  dollars before the block           10.03   in 3 calls from 1 stolen accounts, 0 never blocked by their own limit
+  first fraudulent call to block        67.90 s
+  over the 10 dollar limit by        0.0348
+  guesses 61, refused by a lock 55, before the first lock 5
+  normal customers blocked by mistake: 0 of 22 . Slowed by a call limit: 0

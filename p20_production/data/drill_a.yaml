@@ -1,0 +1,17 @@
+# Drill A: the burst. Used for tuning.
+name: a
+seed: 20
+targets:
+  - account: "2001"          # a strong password: the burst never finds it
+    source: 1
+    guess_gap_s: 0.2
+    guesses: 60
+    found_on: null
+  - account: "2002"          # its password is its own extension number
+    source: 2
+    start_s: 14
+    guess_gap_s: 1.0
+    guesses: 20
+    found_on: 2
+    calls: {rate: premium B, at_once: 10, each: null, length_s: 120, gap_s: 1.0}
+watch_s: 240                 # the drill ends here, even if nothing stopped it

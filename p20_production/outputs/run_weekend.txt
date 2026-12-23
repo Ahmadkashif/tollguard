@@ -1,0 +1,12 @@
+
+made in 380 s
+SIMULATED WEEKEND, Friday 18:00 to Monday 08:00. Same code as the live drill, but the clock jumps.
+Invented rates and an invented calling pattern: the dollars say how the layers compare, not what fraud costs.
+
+defence                  dollars  fraud calls  first call to block  wrongly blocked
+none                  111,590.25       18,600                never         0 of 22
+lockout               111,590.25       18,600                never         0 of 22
+limits                 33,477.60        5,580                never         0 of 22
+alarm                      10.00           10               24.5 s         0 of 22
+all                        10.01            3               67.8 s         0 of 22
+calls abroad off            0.00            0                never         1 of 22
