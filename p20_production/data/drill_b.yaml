@@ -1,0 +1,16 @@
+accounts: 19
+guess_gap_s: 70
+at_once: 2
+premium: B
+seed: 995606375
+master: 1cc38e2e8ccdd94dcc83c188c9d1815e
+addresses: 11
+weak_accounts: 15
+found_on: 4
+calls_each: 5
+call_s: 88
+call_gap_s: 15
+start_spread_s: 7
+name: b
+guesses: 8
+watch_s: 3600

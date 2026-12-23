@@ -95,8 +95,10 @@ def stack_drill(args) -> int:
     from p20_production.stack import control
     from p20_production.stack.service import layers_from
     seed, load = drills.Drill.load(args.name).seed if args.seed is None else args.seed, os.getloadavg()[0]
+    if control.free_mb() < control.NEED_MB:
+        raise SystemExit(f"only {control.free_mb()} MB of memory is available. Nothing was started")
     file = args.save or f"stack_{args.name}_{args.block_by}.jsonl"
-    events = control.drill(args.name, args.seed, args.defence, args.block_by, file)
+    events = control.drill(args.name, args.seed, args.defence, args.block_by, file, drills.Drill.load(args.name).length_s)
     limits = Limits.load(layers=layers_from(args.defence, args.block_by))
     print(f"In containers. The block comes from the {args.block_by}. Load after {os.getloadavg()[0]:.1f}")
     print_score({"drill": args.name, "seed": seed, "layers": limits.layers, "load": round(load, 1)} | score(events), limits)

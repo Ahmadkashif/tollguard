@@ -1,0 +1,15 @@
+redis       1.1.1.1:443     no way out: [Errno 101] Network is unreachable
+redis       1.1.1.1:80      no way out: [Errno 101] Network is unreachable
+redis       8.8.8.8:53      no way out: [Errno 101] Network is unreachable
+registrar   1.1.1.1:443     no way out: [Errno 101] Network is unreachable
+registrar   1.1.1.1:80      no way out: [Errno 101] Network is unreachable
+registrar   8.8.8.8:53      no way out: [Errno 101] Network is unreachable
+prometheus  1.1.1.1:443     no way out: timed out
+prometheus  1.1.1.1:80      no way out: timed out
+prometheus  8.8.8.8:53      no way out: timed out
+grafana     1.1.1.1:443     no way out: timed out
+grafana     1.1.1.1:80      no way out: timed out
+grafana     8.8.8.8:53      no way out: timed out
+jaeger      1.1.1.1:443     no way out: timed out
+jaeger      1.1.1.1:80      no way out: timed out
+jaeger      8.8.8.8:53      no way out: timed out

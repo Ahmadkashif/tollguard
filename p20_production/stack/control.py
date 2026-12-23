@@ -11,6 +11,7 @@ import json
 import os
 import socket
 import subprocess
+import threading
 import time
 
 from p20_production import HOST, OUTPUT_DIR, PACKAGE_DIR
@@ -57,7 +58,14 @@ def down() -> None:
     compose("--profile", "*", "down")          # removes this project's containers and networks. The images stay
 
 
-def drill(name: str, seed: int | None, defence: str, block_by: str, events: str) -> list[dict]:
+def usage(when: str) -> str:
+    """One line per container, with the load of the whole machine."""
+    ids = compose("ps", "-q").split()
+    table = subprocess.run(["docker", "stats", "--no-stream", "--format", "{{.Name}} {{.CPUPerc}} {{.MemUsage}}", *ids], capture_output=True, text=True).stdout
+    return f"{when}, load {os.getloadavg()[0]:.1f}, {free_mb()} MB available\n" + "".join(f"  {line}\n" for line in sorted(table.splitlines()))
+
+
+def drill(name: str, seed: int | None, defence: str, block_by: str, events: str, length_s: float) -> list[dict]:
     """One drill in containers, from an empty memory. Returns what the registrar wrote down."""
     path = OUTPUT_DIR / events
     path.unlink(missing_ok=True)
@@ -66,6 +74,13 @@ def drill(name: str, seed: int | None, defence: str, block_by: str, events: str)
     compose("exec", "-T", "redis", "redis-cli", "flushall")
     compose("up", "-d", "--wait", "redis", "registrar", *WATCHERS, env=env)
     time.sleep(12)                              # Grafana sees two rounds of the empty registrar first
-    compose("run", "--rm", "-T", "--no-deps", "drill", env=env)
-    time.sleep(1)
+    seen = [usage("start")]
+    middle = threading.Timer(length_s / 2, lambda: seen.append(usage("middle")))
+    middle.start()
+    try:
+        compose("run", "--rm", "-T", "--no-deps", "drill", env=env)
+    finally:
+        middle.cancel()
+    seen.append(usage("end"))
+    path.with_suffix(".stats.txt").write_text("".join(seen))
     return [json.loads(line) for line in path.read_text().splitlines()]

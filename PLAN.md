@@ -350,3 +350,5 @@ Where this section differs from a to k, this section wins.
 3. **What else runs live, once each:** B without the provider limit, and B with the Grafana alert in place of the gateway's own alarms. Drill A gets 5 live runs for each arm.
 4. **B's 4 other seeds run on the simulated clock,** not live as section m says, and the deck will label them so. B can last up to an hour a run. This was decided without knowing how long it will be.
 5. **Tuning runs in containers, drill A:** 10.01 dollars and 67.75 s with the gateway's block, 13.74 dollars and 92.6 s with the Grafana alert.
+6. **B's 4 other seeds are fixed:** the file's seed plus 1, 2, 3 and 4, on the simulated clock, and labelled so.
+7. **Drill B's file** was made with `finish-b` from the sealed values. The three live B runs are the only commands allowed past 3 minutes, one at a time. `docker stats` and the load are saved at the start, the middle and the end of each.
