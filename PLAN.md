@@ -352,3 +352,7 @@ Where this section differs from a to k, this section wins.
 5. **Tuning runs in containers, drill A:** 10.01 dollars and 67.75 s with the gateway's block, 13.74 dollars and 92.6 s with the Grafana alert.
 6. **B's 4 other seeds are fixed:** the file's seed plus 1, 2, 3 and 4, on the simulated clock, and labelled so.
 7. **Drill B's file** was made with `finish-b` from the sealed values. The three live B runs are the only commands allowed past 3 minutes, one at a time. `docker stats` and the load are saved at the start, the middle and the end of each.
+
+## o. Run after seeing B (23 Dec 2026)
+
+1. **One extra, thought of after B's result was known:** B's file with only `addresses` changed from 11 to 19, once, on the simulated clock, with all four defences. The reason: in B, 8 of the 11 addresses were locked because each tried two accounts. The 3 that tried one account each were never locked, and all 3 got in. Locks per address and locks per account are two separate defences. This run is labelled "run after seeing B" and never joins the headline. No defence, threshold or score changes because of it.
