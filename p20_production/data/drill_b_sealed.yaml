@@ -1,0 +1,7 @@
+# Drill B, sealed values renamed to worker 4's schema names. Source: p20_drill_b_secret.txt (sha256 7c9f7189...).
+accounts: 19
+guess_gap_s: 70
+at_once: 2
+premium: B
+seed: 995606375
+master: "1cc38e2e8ccdd94dcc83c188c9d1815e"

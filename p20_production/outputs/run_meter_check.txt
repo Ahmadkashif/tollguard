@@ -1,0 +1,12 @@
+ESTIMATES from list prices.     call  minutes     meter   recount    apart
+                                 d01     1.65    0.0581    0.0581    0.00%
+                                 d02     1.92    0.0693    0.0693    0.00%
+                                 d03     2.01    0.0697    0.0697    0.00%
+                                 d04     2.59    0.0838    0.0838    0.00%
+                                 d05     2.87    0.0956    0.0956    0.00%
+                                 d06     1.98    0.0639    0.0639    0.00%
+                                 d07     2.06    0.0674    0.0674    0.00%
+                                 d08     1.60    0.0561    0.0561    0.00%
+                                 d09     2.75    0.0901    0.0901    0.00%
+                                 d10     2.84    0.0926    0.0926    0.00%
+worst difference 0.00%. The target is 10%. This checks my arithmetic. It is not a provider's bill.

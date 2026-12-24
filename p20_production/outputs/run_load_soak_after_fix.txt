@@ -1,0 +1,10 @@
+soak              20  219784     4541    1707    4965   11812          320 ms  "connected": 390, "failed": 219374, "dropped": 20 <- generator
+
+soak, MOCKED speech and voice, p18@5fea6b7-c419c76e, load 7.5 at the start
+step           calls  placed  answers  p50 ms  p95 ms   worst  generator late  ends
+soak              20  219784     4541    1707    4965   11812          320 ms  "connected": 390, "failed": 219374, "dropped": 20 <- generator
+
+memory after the first 10 minutes: {'growth': 1.1379, 'from_mb': 1087.5, 'to_mb': 2325.0, 'peak_mb': 2589.7}
+measured on 8 logical CPUs that share physical cores with other work
+
+Note added after the run: the kernel killed the agent at its 2.5 GB limit after about 51 minutes, and the run was over. 411 calls had been placed: 390 connected, 20 cut off by the kill, 1 failed. The other 219,373 are generator retries against the dead port, not callers.

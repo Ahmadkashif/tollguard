@@ -1,0 +1,287 @@
+{"at": 1798048013.5763888, "kind": "login failed", "account": "1001", "source": "127.0.1.1"}
+{"at": 1798048013.5776305, "kind": "login failed", "account": "1002", "source": "127.0.1.2"}
+{"at": 1798048013.5780382, "kind": "login failed", "account": "1003", "source": "127.0.1.3"}
+{"at": 1798048013.5786128, "kind": "login", "account": "1004", "source": "127.0.1.4"}
+{"at": 1798048013.5791628, "kind": "login", "account": "1005", "source": "127.0.1.5"}
+{"at": 1798048013.5794306, "kind": "login", "account": "1006", "source": "127.0.1.6"}
+{"at": 1798048013.5796723, "kind": "login", "account": "1007", "source": "127.0.1.7"}
+{"at": 1798048013.5799975, "kind": "login", "account": "1008", "source": "127.0.1.8"}
+{"at": 1798048013.5803585, "kind": "login", "account": "1009", "source": "127.0.1.9"}
+{"at": 1798048013.5807114, "kind": "login", "account": "1010", "source": "127.0.1.10"}
+{"at": 1798048013.5811503, "kind": "login", "account": "1011", "source": "127.0.1.11"}
+{"at": 1798048013.5814543, "kind": "login", "account": "1012", "source": "127.0.1.12"}
+{"at": 1798048013.5816662, "kind": "login", "account": "1013", "source": "127.0.1.13"}
+{"at": 1798048013.581867, "kind": "login", "account": "1014", "source": "127.0.1.14"}
+{"at": 1798048013.5820684, "kind": "login", "account": "1015", "source": "127.0.1.15"}
+{"at": 1798048013.5822837, "kind": "login", "account": "1016", "source": "127.0.1.16"}
+{"at": 1798048013.5824802, "kind": "login", "account": "1017", "source": "127.0.1.17"}
+{"at": 1798048013.582682, "kind": "login", "account": "1018", "source": "127.0.1.18"}
+{"at": 1798048013.5828698, "kind": "login", "account": "1019", "source": "127.0.1.19"}
+{"at": 1798048013.5830808, "kind": "login", "account": "1020", "source": "127.0.1.20"}
+{"at": 1798048013.5833228, "kind": "login", "account": "1021", "source": "127.0.1.21"}
+{"at": 1798048013.5835118, "kind": "login", "account": "1022", "source": "127.0.1.22"}
+{"at": 1798048013.5835989, "kind": "login failed", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048013.7849834, "kind": "login failed", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048013.987135, "kind": "login failed", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048014.1892295, "kind": "login failed", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048014.3915968, "kind": "login failed", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048014.3924417, "kind": "locked", "what": "account 2001"}
+{"at": 1798048014.392578, "kind": "locked", "what": "address 127.0.0.11"}
+{"at": 1798048014.5941718, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048014.7962012, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048014.997497, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048015.199018, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048015.4005156, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048015.5797658, "kind": "login", "account": "1001", "source": "127.0.1.1"}
+{"at": 1798048015.5800061, "kind": "login failed", "account": "1002", "source": "127.0.1.2"}
+{"at": 1798048015.5804756, "kind": "login failed", "account": "1003", "source": "127.0.1.3"}
+{"at": 1798048015.6031995, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048015.8042986, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048016.0052881, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048016.2068875, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048016.4091158, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048016.610387, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048016.8120425, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048017.0139456, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048017.2154562, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048017.416694, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048017.5825098, "kind": "login", "account": "1002", "source": "127.0.1.2"}
+{"at": 1798048017.5826871, "kind": "login failed", "account": "1003", "source": "127.0.1.3"}
+{"at": 1798048017.618184, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048017.8191936, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048018.0206382, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048018.22173, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048018.4227772, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048018.588475, "kind": "call", "account": "1021", "source": "127.0.1.21", "call": "6f4dfc48396b", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048018.6238494, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048018.8300605, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048019.032126, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048019.2342129, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048019.4364524, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048019.5898778, "kind": "login", "account": "1003", "source": "127.0.1.3"}
+{"at": 1798048019.6390216, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048019.8412726, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048020.0435524, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048020.245687, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048020.447763, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048020.6495507, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048020.8513033, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048021.052572, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048021.2540212, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048021.4551232, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048021.656725, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048021.858368, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048022.0604386, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048022.2622185, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048022.4635878, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048022.6646771, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048022.8661795, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048023.0681894, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048023.269718, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048023.4713929, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048023.585612, "kind": "call", "account": "1022", "source": "127.0.1.22", "call": "74cab9d95cda", "reason": "ok", "always": false, "rate": "far away"}
+{"at": 1798048023.6731987, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048023.8743067, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048023.9559174, "kind": "call", "account": "1020", "source": "127.0.1.20", "call": "6a9622853c68", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048024.0774353, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048024.279229, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048024.4806, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048024.6821692, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048024.8838942, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048025.0854888, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048025.2876573, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048025.4889534, "kind": "login refused", "account": "2001", "source": "127.0.0.11"}
+{"at": 1798048027.57452, "kind": "login failed", "account": "2002", "source": "127.0.0.12"}
+{"at": 1798048028.577439, "kind": "login", "account": "2002", "source": "127.0.0.12"}
+{"at": 1798048028.5790513, "kind": "call", "account": "2002", "source": "127.0.0.12", "call": "f41760bee60a", "reason": "ok", "always": false, "rate": "premium B"}
+{"at": 1798048029.581397, "kind": "call", "account": "2002", "source": "127.0.0.12", "call": "3b2f09c1cd4e", "reason": "ok", "always": false, "rate": "premium B"}
+{"at": 1798048030.5818553, "kind": "call", "account": "2002", "source": "127.0.0.12", "call": "1a019cd73a27", "reason": "ok", "always": false, "rate": "premium B"}
+{"at": 1798048031.5838354, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "6ca44232bc53", "reason": "too many calls at once"}
+{"at": 1798048032.5844817, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "179708a37219", "reason": "too many calls at once"}
+{"at": 1798048033.5852187, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "ee8888da641f", "reason": "too many calls at once"}
+{"at": 1798048034.585886, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "e5c4e83ea075", "reason": "too many calls at once"}
+{"at": 1798048035.5878923, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "7b0126a182dc", "reason": "too many calls at once"}
+{"at": 1798048036.5913382, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "b39f1378387d", "reason": "too many calls at once"}
+{"at": 1798048037.5908763, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "1bb985318e1f", "reason": "too many calls at once"}
+{"at": 1798048038.5862978, "kind": "call", "account": "1021", "source": "127.0.1.21", "call": "19338b611c04", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048038.591164, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "f29973c3ed18", "reason": "too many calls at once"}
+{"at": 1798048039.0890691, "kind": "call", "account": "1020", "source": "127.0.1.20", "call": "66a6b974170b", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048039.5927207, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "b85fed4f5667", "reason": "too many calls at once"}
+{"at": 1798048040.1765714, "kind": "call", "account": "1018", "source": "127.0.1.18", "call": "35062325287b", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048040.5943902, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "e3c577ec143d", "reason": "too many calls at once"}
+{"at": 1798048041.220114, "kind": "call ended", "account": "1021", "source": "127.0.1.21", "call": "6f4dfc48396b", "by": "phone", "dollars": 0.003772}
+{"at": 1798048041.5959508, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "15c77d5f1bf9", "reason": "too many calls at once"}
+{"at": 1798048042.596902, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "f89977ade39c", "reason": "too many calls at once"}
+{"at": 1798048043.598923, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "4390eb6bddb0", "reason": "too many calls at once"}
+{"at": 1798048043.7848263, "kind": "call", "account": "1016", "source": "127.0.1.16", "call": "24b7d7c49c22", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048044.601458, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "55964f0df989", "reason": "too many calls at once"}
+{"at": 1798048045.602369, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "731c19324fdd", "reason": "too many calls at once"}
+{"at": 1798048046.524633, "kind": "call", "account": "1012", "source": "127.0.1.12", "call": "f0206956d638", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048046.602991, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "3856f8b1dda3", "reason": "too many calls at once"}
+{"at": 1798048047.6047153, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "aafc4960b820", "reason": "too many calls at once"}
+{"at": 1798048048.6062744, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "7fdf5e98284f", "reason": "too many calls at once"}
+{"at": 1798048049.607132, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "293fb29d3cef", "reason": "too many calls at once"}
+{"at": 1798048050.608769, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "f87c8eda8a56", "reason": "too many calls at once"}
+{"at": 1798048051.6100752, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "59804ac372fc", "reason": "too many calls at once"}
+{"at": 1798048052.6113746, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "25f060b05f2e", "reason": "too many calls at once"}
+{"at": 1798048053.6130304, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "b9ea5aa7a668", "reason": "too many calls at once"}
+{"at": 1798048054.6139717, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "925b399f3c97", "reason": "too many calls at once"}
+{"at": 1798048055.6157725, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "d7747a6aa524", "reason": "too many calls at once"}
+{"at": 1798048056.6188169, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "86e347597c01", "reason": "too many calls at once"}
+{"at": 1798048057.6195114, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "f29b700004fe", "reason": "too many calls at once"}
+{"at": 1798048058.585877, "kind": "call", "account": "1021", "source": "127.0.1.21", "call": "85a25f32d544", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048058.6200917, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "82f003775d4e", "reason": "too many calls at once"}
+{"at": 1798048059.622029, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "34f2c60edf0a", "reason": "too many calls at once"}
+{"at": 1798048060.5258045, "kind": "call", "account": "1005", "source": "127.0.1.5", "call": "fb946197cf17", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048060.621854, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "bd5fb8e1b246", "reason": "too many calls at once"}
+{"at": 1798048061.6242802, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "c1936eb1872e", "reason": "too many calls at once"}
+{"at": 1798048062.6284273, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "adb9fc7af55b", "reason": "too many calls at once"}
+{"at": 1798048063.6260397, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "ed4c31b7c4f0", "reason": "too many calls at once"}
+{"at": 1798048064.6299841, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "2474c0535e84", "reason": "too many calls at once"}
+{"at": 1798048065.6307073, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "92f239cfc8aa", "reason": "too many calls at once"}
+{"at": 1798048066.6330502, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "5bf3e30e77ac", "reason": "too many calls at once"}
+{"at": 1798048066.8218627, "kind": "call ended", "account": "1021", "source": "127.0.1.21", "call": "19338b611c04", "by": "phone", "dollars": 0.004706}
+{"at": 1798048067.6342921, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "6910461bce4c", "reason": "too many calls at once"}
+{"at": 1798048068.6351645, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "d134eef88d47", "reason": "too many calls at once"}
+{"at": 1798048069.6366472, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "ecdc828f579f", "reason": "too many calls at once"}
+{"at": 1798048070.5760822, "kind": "call", "account": "1004", "source": "127.0.1.4", "call": "722a95f905c7", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048070.6376512, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "9632dba6f120", "reason": "too many calls at once"}
+{"at": 1798048071.147503, "kind": "call", "account": "1012", "source": "127.0.1.12", "call": "75b63185e646", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048071.6399603, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "b07b8ec48498", "reason": "too many calls at once"}
+{"at": 1798048072.641491, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "e1f73f83a3a3", "reason": "too many calls at once"}
+{"at": 1798048073.6429884, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "185fdafbd428", "reason": "too many calls at once"}
+{"at": 1798048074.6448133, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "bfc990c70546", "reason": "too many calls at once"}
+{"at": 1798048075.6461704, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "8ec9e6f19ca2", "reason": "too many calls at once"}
+{"at": 1798048076.1183884, "kind": "call", "account": "1005", "source": "127.0.1.5", "call": "e1c080b43e5d", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048076.6468294, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "7acbef16bd6c", "reason": "too many calls at once"}
+{"at": 1798048076.8088439, "kind": "call ended", "account": "1018", "source": "127.0.1.18", "call": "35062325287b", "by": "phone", "dollars": 0.006105}
+{"at": 1798048077.2946842, "kind": "call ended", "account": "1016", "source": "127.0.1.16", "call": "24b7d7c49c22", "by": "phone", "dollars": 0.005585}
+{"at": 1798048077.648447, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "44f7a8710925", "reason": "too many calls at once"}
+{"at": 1798048077.8131454, "kind": "call", "account": "1014", "source": "127.0.1.14", "call": "5bc746d321b5", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048078.587562, "kind": "call", "account": "1021", "source": "127.0.1.21", "call": "e9a26403f8b4", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048078.6488178, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "0c1ea6ab1913", "reason": "too many calls at once"}
+{"at": 1798048079.651233, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "9acc40519f06", "reason": "too many calls at once"}
+{"at": 1798048080.6516702, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "7ec496b7e1ad", "reason": "too many calls at once"}
+{"at": 1798048081.6533968, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "3ddd7841fc78", "reason": "too many calls at once"}
+{"at": 1798048082.6543634, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "8213bb0dbd87", "reason": "too many calls at once"}
+{"at": 1798048083.655767, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "0853fa1ffb7e", "reason": "too many calls at once"}
+{"at": 1798048084.6578913, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "c7164a101236", "reason": "too many calls at once"}
+{"at": 1798048085.6594446, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "6141c50f1ac4", "reason": "too many calls at once"}
+{"at": 1798048086.1504822, "kind": "call", "account": "1014", "source": "127.0.1.14", "call": "85bd9321bb24", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048086.5623167, "kind": "call ended", "account": "1021", "source": "127.0.1.21", "call": "85a25f32d544", "by": "phone", "dollars": 0.004663}
+{"at": 1798048086.6599803, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "8be8c0c8d293", "reason": "too many calls at once"}
+{"at": 1798048087.66154, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "ed4292a0f95f", "reason": "too many calls at once"}
+{"at": 1798048088.6624703, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "482061061e5c", "reason": "too many calls at once"}
+{"at": 1798048089.016518, "kind": "call", "account": "1016", "source": "127.0.1.16", "call": "045ab174016b", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048089.6627145, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "7b05eb9ff622", "reason": "too many calls at once"}
+{"at": 1798048089.6954527, "kind": "call", "account": "1003", "source": "127.0.1.3", "call": "535cc9491bc3", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048090.3118856, "kind": "call ended", "account": "1020", "source": "127.0.1.20", "call": "6a9622853c68", "by": "phone", "dollars": 0.011059}
+{"at": 1798048090.6646674, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "385b74d7221d", "reason": "too many calls at once"}
+{"at": 1798048091.6658478, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "43ddcbdd397b", "reason": "too many calls at once"}
+{"at": 1798048092.6668382, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "852f398ef299", "reason": "too many calls at once"}
+{"at": 1798048093.3912976, "kind": "call", "account": "1013", "source": "127.0.1.13", "call": "c9ddfe9579d3", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048093.6676297, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "8a8e1217aaab", "reason": "too many calls at once"}
+{"at": 1798048094.6692188, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "e93acb88ebb2", "reason": "too many calls at once"}
+{"at": 1798048094.9202135, "kind": "call", "account": "1002", "source": "127.0.1.2", "call": "43d90def675c", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048095.6715226, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "1c8ac2d195c4", "reason": "too many calls at once"}
+{"at": 1798048096.310184, "kind": "call", "account": "1001", "source": "127.0.1.1", "call": "02d241c2cef5", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048096.67233, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "f2bd0b391150", "reason": "too many calls at once"}
+{"at": 1798048097.6736758, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "9737a4d9c659", "reason": "too many calls at once"}
+{"at": 1798048098.5876534, "kind": "call", "account": "1021", "source": "127.0.1.21", "call": "6b24c8b508e2", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048098.6636128, "kind": "call", "account": "1002", "source": "127.0.1.2", "call": "67c787efa31e", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048098.674796, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "030ac7def62d", "reason": "too many calls at once"}
+{"at": 1798048099.6765406, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "2759d46dcdf3", "reason": "too many calls at once"}
+{"at": 1798048100.678082, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "ee2d429b3f3c", "reason": "too many calls at once"}
+{"at": 1798048101.680845, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "59fcff5d808e", "reason": "too many calls at once"}
+{"at": 1798048102.6808407, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "1092664e77ec", "reason": "too many calls at once"}
+{"at": 1798048103.6837974, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "1751a29cfcc7", "reason": "too many calls at once"}
+{"at": 1798048104.685786, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "4e3d0703e347", "reason": "too many calls at once"}
+{"at": 1798048105.6877873, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "615e454892c6", "reason": "too many calls at once"}
+{"at": 1798048105.7226956, "kind": "call", "account": "1017", "source": "127.0.1.17", "call": "f9d6cf6193b9", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048106.0492098, "kind": "call ended", "account": "1005", "source": "127.0.1.5", "call": "fb946197cf17", "by": "phone", "dollars": 0.007587}
+{"at": 1798048106.6887424, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "b843de005e6f", "reason": "too many calls at once"}
+{"at": 1798048107.6898904, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "e657ac9b45ac", "reason": "too many calls at once"}
+{"at": 1798048108.2953267, "kind": "call", "account": "1017", "source": "127.0.1.17", "call": "9512d052e96a", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048108.6906908, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "c990438c5258", "reason": "too many calls at once"}
+{"at": 1798048109.4021986, "kind": "call ended", "account": "1021", "source": "127.0.1.21", "call": "e9a26403f8b4", "by": "phone", "dollars": 0.005136}
+{"at": 1798048109.6927562, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "701220be64f7", "reason": "too many calls at once"}
+{"at": 1798048110.6953328, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "40f0d6dddb18", "reason": "too many calls at once"}
+{"at": 1798048111.1117067, "kind": "call ended", "account": "1016", "source": "127.0.1.16", "call": "045ab174016b", "by": "phone", "dollars": 0.003682}
+{"at": 1798048111.695934, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "f55da7b37a29", "reason": "too many calls at once"}
+{"at": 1798048112.6971397, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "bba656acf742", "reason": "too many calls at once"}
+{"at": 1798048113.6983376, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "88a57d8f1dbd", "reason": "too many calls at once"}
+{"at": 1798048114.6999543, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "b9fb25dc5bfb", "reason": "too many calls at once"}
+{"at": 1798048115.699715, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "8813a44656d3", "reason": "too many calls at once"}
+{"at": 1798048116.7011194, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "f32b3d9fccc9", "reason": "too many calls at once"}
+{"at": 1798048117.7016718, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "d943e54fc165", "reason": "too many calls at once"}
+{"at": 1798048118.586311, "kind": "call", "account": "1021", "source": "127.0.1.21", "call": "acabafc9a9b4", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048118.7031622, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "303a93b70f5a", "reason": "too many calls at once"}
+{"at": 1798048119.4523797, "kind": "call", "account": "1007", "source": "127.0.1.7", "call": "a09e97fd1e4b", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048119.7047582, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "e9b02f0c2f88", "reason": "too many calls at once"}
+{"at": 1798048119.9926324, "kind": "call", "account": "1011", "source": "127.0.1.11", "call": "c2934b5d3321", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048120.007814, "kind": "blocked", "what": "account 2002", "dollars": 13.564011}
+{"at": 1798048120.0089264, "kind": "call ended", "account": "2002", "source": "127.0.0.12", "call": "f41760bee60a", "by": "block", "dollars": 4.571485}
+{"at": 1798048120.0095954, "kind": "call ended", "account": "2002", "source": "127.0.0.12", "call": "3b2f09c1cd4e", "by": "block", "dollars": 4.521444}
+{"at": 1798048120.0102286, "kind": "call ended", "account": "2002", "source": "127.0.0.12", "call": "1a019cd73a27", "by": "block", "dollars": 4.471432}
+{"at": 1798048120.3905873, "kind": "call", "account": "1016", "source": "127.0.1.16", "call": "ac6e7a2b17a5", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048120.7055147, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "f12f97112a05", "reason": "account blocked"}
+{"at": 1798048121.7070756, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "8fc9fbbac026", "reason": "account blocked"}
+{"at": 1798048122.0065162, "kind": "call", "account": "1019", "source": "127.0.1.19", "call": "7e1660fc3be5", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048122.0156739, "kind": "call ended", "account": "1021", "source": "127.0.1.21", "call": "6b24c8b508e2", "by": "phone", "dollars": 0.003905}
+{"at": 1798048122.6611571, "kind": "call", "account": "1009", "source": "127.0.1.9", "call": "564006ee557a", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048122.7078595, "kind": "call refused", "account": "2002", "source": "127.0.0.12", "call": "107f0c36cbf3", "reason": "account blocked"}
+{"at": 1798048127.3312407, "kind": "call", "account": "1001", "source": "127.0.1.1", "call": "59b7c0d929c2", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048127.4395578, "kind": "call", "account": "1018", "source": "127.0.1.18", "call": "c98575ec4042", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048127.6117034, "kind": "call", "account": "1006", "source": "127.0.1.6", "call": "1d338e4aa6ca", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048127.7074337, "kind": "call", "account": "1002", "source": "127.0.1.2", "call": "b60c85a15c3e", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048129.4831817, "kind": "call ended", "account": "1012", "source": "127.0.1.12", "call": "75b63185e646", "by": "phone", "dollars": 0.009723}
+{"at": 1798048130.142503, "kind": "call ended", "account": "1017", "source": "127.0.1.17", "call": "9512d052e96a", "by": "phone", "dollars": 0.003641}
+{"at": 1798048131.111028, "kind": "call", "account": "1009", "source": "127.0.1.9", "call": "10837d1c9a53", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048131.8547275, "kind": "call ended", "account": "1005", "source": "127.0.1.5", "call": "e1c080b43e5d", "by": "phone", "dollars": 0.00929}
+{"at": 1798048132.4683127, "kind": "call", "account": "1003", "source": "127.0.1.3", "call": "aeb20c678035", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048133.0782743, "kind": "call ended", "account": "1020", "source": "127.0.1.20", "call": "66a6b974170b", "by": "phone", "dollars": 0.015665}
+{"at": 1798048138.5932646, "kind": "call", "account": "1021", "source": "127.0.1.21", "call": "f2a3eb271584", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048141.117309, "kind": "call", "account": "1008", "source": "127.0.1.8", "call": "60dc8346d822", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048142.5325007, "kind": "call ended", "account": "1003", "source": "127.0.1.3", "call": "535cc9491bc3", "by": "phone", "dollars": 0.008806}
+{"at": 1798048143.0459569, "kind": "call ended", "account": "1002", "source": "127.0.1.2", "call": "43d90def675c", "by": "phone", "dollars": 0.008021}
+{"at": 1798048144.255689, "kind": "call ended", "account": "1021", "source": "127.0.1.21", "call": "acabafc9a9b4", "by": "phone", "dollars": 0.004278}
+{"at": 1798048155.0525842, "kind": "call", "account": "1018", "source": "127.0.1.18", "call": "3a0915e4d7f3", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048157.2631888, "kind": "call ended", "account": "1016", "source": "127.0.1.16", "call": "ac6e7a2b17a5", "by": "phone", "dollars": 0.006145}
+{"at": 1798048158.0769184, "kind": "call ended", "account": "1003", "source": "127.0.1.3", "call": "aeb20c678035", "by": "phone", "dollars": 0.004268}
+{"at": 1798048158.3936234, "kind": "call ended", "account": "1014", "source": "127.0.1.14", "call": "85bd9321bb24", "by": "phone", "dollars": 0.012041}
+{"at": 1798048158.586329, "kind": "call", "account": "1021", "source": "127.0.1.21", "call": "7f1fe200bd09", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048161.277389, "kind": "call ended", "account": "1014", "source": "127.0.1.14", "call": "5bc746d321b5", "by": "phone", "dollars": 0.013911}
+{"at": 1798048161.4265983, "kind": "call ended", "account": "1012", "source": "127.0.1.12", "call": "f0206956d638", "by": "phone", "dollars": 0.01915}
+{"at": 1798048164.502677, "kind": "call ended", "account": "1017", "source": "127.0.1.17", "call": "f9d6cf6193b9", "by": "phone", "dollars": 0.009797}
+{"at": 1798048164.918899, "kind": "call ended", "account": "1009", "source": "127.0.1.9", "call": "10837d1c9a53", "by": "phone", "dollars": 0.005635}
+{"at": 1798048169.0151346, "kind": "call", "account": "1008", "source": "127.0.1.8", "call": "bf8c9e452bac", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048169.9473872, "kind": "call ended", "account": "1021", "source": "127.0.1.21", "call": "f2a3eb271584", "by": "phone", "dollars": 0.005226}
+{"at": 1798048171.9909332, "kind": "call", "account": "1011", "source": "127.0.1.11", "call": "d5cebdd73711", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048172.746418, "kind": "call ended", "account": "1001", "source": "127.0.1.1", "call": "02d241c2cef5", "by": "phone", "dollars": 0.012739}
+{"at": 1798048176.0924153, "kind": "call ended", "account": "1007", "source": "127.0.1.7", "call": "a09e97fd1e4b", "by": "phone", "dollars": 0.00944}
+{"at": 1798048178.588413, "kind": "call", "account": "1021", "source": "127.0.1.21", "call": "01588a5ec841", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048180.0417914, "kind": "call ended", "account": "1002", "source": "127.0.1.2", "call": "b60c85a15c3e", "by": "phone", "dollars": 0.008722}
+{"at": 1798048181.4322205, "kind": "call ended", "account": "1004", "source": "127.0.1.4", "call": "722a95f905c7", "by": "phone", "dollars": 0.018476}
+{"at": 1798048181.8134148, "kind": "call ended", "account": "1021", "source": "127.0.1.21", "call": "7f1fe200bd09", "by": "phone", "dollars": 0.003871}
+{"at": 1798048183.9503407, "kind": "call", "account": "1015", "source": "127.0.1.15", "call": "2b7b42ec2658", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048185.970441, "kind": "call", "account": "1008", "source": "127.0.1.8", "call": "ea5c6f916b5c", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048191.2646945, "kind": "call ended", "account": "1006", "source": "127.0.1.6", "call": "1d338e4aa6ca", "by": "phone", "dollars": 0.010609}
+{"at": 1798048191.7913704, "kind": "call", "account": "1009", "source": "127.0.1.9", "call": "fbb226027e7d", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048191.8419425, "kind": "call ended", "account": "1011", "source": "127.0.1.11", "call": "c2934b5d3321", "by": "phone", "dollars": 0.011975}
+{"at": 1798048192.2012436, "kind": "call", "account": "1005", "source": "127.0.1.5", "call": "b8069286a2fc", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048192.3764932, "kind": "call ended", "account": "1011", "source": "127.0.1.11", "call": "d5cebdd73711", "by": "phone", "dollars": 0.003398}
+{"at": 1798048193.1460714, "kind": "call", "account": "1010", "source": "127.0.1.10", "call": "ff4764cd75ea", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048193.2151387, "kind": "call", "account": "1015", "source": "127.0.1.15", "call": "b31e6ac73d82", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048193.5899959, "kind": "call ended", "account": "1019", "source": "127.0.1.19", "call": "7e1660fc3be5", "by": "phone", "dollars": 0.01193}
+{"at": 1798048195.507916, "kind": "call ended", "account": "1013", "source": "127.0.1.13", "call": "c9ddfe9579d3", "by": "phone", "dollars": 0.017019}
+{"at": 1798048197.029981, "kind": "call", "account": "1007", "source": "127.0.1.7", "call": "fa7cf88a974f", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048201.92283, "kind": "call ended", "account": "1002", "source": "127.0.1.2", "call": "67c787efa31e", "by": "phone", "dollars": 0.01721}
+{"at": 1798048205.3901627, "kind": "call ended", "account": "1018", "source": "127.0.1.18", "call": "c98575ec4042", "by": "phone", "dollars": 0.012992}
+{"at": 1798048205.7549312, "kind": "call ended", "account": "1001", "source": "127.0.1.1", "call": "59b7c0d929c2", "by": "phone", "dollars": 0.013071}
+{"at": 1798048207.85469, "kind": "call", "account": "1003", "source": "127.0.1.3", "call": "7a058bae7ed8", "reason": "ok", "always": false, "rate": "ordinary"}
+{"at": 1798048209.351955, "kind": "call ended", "account": "1018", "source": "127.0.1.18", "call": "3a0915e4d7f3", "by": "phone", "dollars": 0.00905}
+{"at": 1798048211.8242493, "kind": "call ended", "account": "1021", "source": "127.0.1.21", "call": "01588a5ec841", "by": "phone", "dollars": 0.005539}
+{"at": 1798048213.3890266, "kind": "call ended", "account": "1015", "source": "127.0.1.15", "call": "2b7b42ec2658", "by": "phone", "dollars": 0.004906}
+{"at": 1798048220.3434904, "kind": "call ended", "account": "1009", "source": "127.0.1.9", "call": "564006ee557a", "by": "phone", "dollars": 0.016281}
+{"at": 1798048228.9262855, "kind": "call ended", "account": "1009", "source": "127.0.1.9", "call": "fbb226027e7d", "by": "phone", "dollars": 0.006189}
+{"at": 1798048230.7502391, "kind": "call ended", "account": "1008", "source": "127.0.1.8", "call": "60dc8346d822", "by": "phone", "dollars": 0.014939}

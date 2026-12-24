@@ -1,0 +1,8 @@
+20 calls, 3 interrupted turns, by the agent's own clock
+stage               turns   p50 ms   p95 ms   worst
+turn_detection        248      808      820     820
+stt                   248      322      627     993
+tts                   248        0        0       0
+playback              248       25       62     152
+first sound           248      840      909    1264
+measured on 8 logical CPUs that share physical cores with other work

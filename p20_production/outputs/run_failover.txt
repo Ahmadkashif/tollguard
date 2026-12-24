@@ -1,0 +1,10 @@
+round  0  error  longest silence before 984 ms, after 919 ms  call kept  sentences by {'main': 1.0, 'error': 1.0}
+round  0  hang   longest silence before 1004 ms, after 7121 ms  call kept  sentences by {'main': 1.0, 'timeout': 1.0}
+round  1  error  longest silence before 899 ms, after 903 ms  call kept  sentences by {'main': 1.0, 'error': 1.0}
+round  1  hang   longest silence before 899 ms, after 7113 ms  call kept  sentences by {'main': 1.0, 'timeout': 1.0}
+round  2  error  longest silence before 949 ms, after 930 ms  call kept  sentences by {'main': 1.0, 'error': 1.0}
+round  2  hang   longest silence before 930 ms, after 7114 ms  call kept  sentences by {'main': 1.0, 'timeout': 1.0}
+round  3  error  longest silence before 931 ms, after 937 ms  call kept  sentences by {'main': 1.0, 'error': 1.0}
+round  3  hang   longest silence before 931 ms, after 7199 ms  call kept  sentences by {'main': 1.0, 'timeout': 1.0}
+round  4  error  longest silence before 951 ms, after 938 ms  call kept  sentences by {'main': 1.0, 'error': 1.0}
+round  4  hang   longest silence before 959 ms, after 7100 ms  call kept  sentences by {'main': 1.0, 'timeout': 1.0}

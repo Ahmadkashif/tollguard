@@ -1,0 +1,18 @@
+CRASH, MOCKED speech and voice, two workers, 4 calls when it happens and 2 new ones after it
+round  0  worker a gone after 0.2 s, exit code 137
+   before the stop  b: connected, a: dropped, None: failed, None: failed
+   after it         b: connected, b: connected
+   to ring back     1
+     knows: nothing yet
+on 8 logical CPUs that share physical cores with other work
+   load 7.75
+CRASH, MOCKED speech and voice, two workers, 4 calls when it happens and 2 new ones after it
+round  1  worker b gone after 0.2 s, exit code 137
+   before the stop  b: dropped, a: connected, b: dropped, b: dropped
+   after it         a: connected, a: connected
+   to ring back     3
+     knows: nothing yet
+     knows: nothing yet
+     knows: nothing yet
+on 8 logical CPUs that share physical cores with other work
+   load 7.58

@@ -1,0 +1,32 @@
+{
+  "uid": "fraud", "title": "Tollguard: fraud", "schemaVersion": 41, "refresh": "5s", "editable": false,
+  "time": {"from": "now-10m", "to": "now"}, "timezone": "browser",
+  "panels": [
+    {"id": 1, "type": "timeseries", "title": "Dollars in 24 hours, by account. Live calls included. Invented rates", "gridPos": {"x": 0, "y": 0, "w": 16, "h": 10},
+     "datasource": {"type": "prometheus", "uid": "prometheus"},
+     "fieldConfig": {"defaults": {"unit": "currencyUSD", "min": 0, "custom": {"lineWidth": 2, "fillOpacity": 0}}, "overrides": [
+       {"matcher": {"id": "byName", "options": "limit"}, "properties": [{"id": "color", "value": {"mode": "fixed", "fixedColor": "red"}}, {"id": "custom.lineStyle", "value": {"fill": "dash", "dash": [8, 6]}}]}]},
+     "options": {"legend": {"displayMode": "list", "placement": "bottom"}, "tooltip": {"mode": "multi", "sort": "desc"}},
+     "targets": [{"refId": "A", "expr": "topk(5, tollguard_spend_dollars)", "legendFormat": "account {{account}}"}, {"refId": "B", "expr": "tollguard_spend_limit_dollars", "legendFormat": "limit"}]},
+    {"id": 2, "type": "stat", "title": "Blocked now", "gridPos": {"x": 16, "y": 0, "w": 8, "h": 5},
+     "datasource": {"type": "prometheus", "uid": "prometheus"},
+     "fieldConfig": {"defaults": {"noValue": "0", "color": {"mode": "thresholds"}, "thresholds": {"mode": "absolute", "steps": [{"color": "green", "value": null}, {"color": "red", "value": 1}]}}, "overrides": []},
+     "options": {"reduceOptions": {"calcs": ["lastNotNull"]}, "colorMode": "value"},
+     "targets": [{"refId": "A", "expr": "sum(tollguard_blocked)"}]},
+    {"id": 3, "type": "stat", "title": "Calls in progress", "gridPos": {"x": 16, "y": 5, "w": 8, "h": 5},
+     "datasource": {"type": "prometheus", "uid": "prometheus"},
+     "fieldConfig": {"defaults": {"noValue": "0"}, "overrides": []},
+     "options": {"reduceOptions": {"calcs": ["lastNotNull"]}, "colorMode": "none"},
+     "targets": [{"refId": "A", "expr": "sum(tollguard_live_calls)"}]},
+    {"id": 4, "type": "timeseries", "title": "Logins, total by result", "gridPos": {"x": 0, "y": 10, "w": 12, "h": 8},
+     "datasource": {"type": "prometheus", "uid": "prometheus"},
+     "fieldConfig": {"defaults": {"min": 0, "custom": {"lineWidth": 2}}, "overrides": []},
+     "options": {"legend": {"displayMode": "list", "placement": "bottom"}},
+     "targets": [{"refId": "A", "expr": "tollguard_logins_total", "legendFormat": "{{result}}"}]},
+    {"id": 5, "type": "timeseries", "title": "Calls, total by result", "gridPos": {"x": 12, "y": 10, "w": 12, "h": 8},
+     "datasource": {"type": "prometheus", "uid": "prometheus"},
+     "fieldConfig": {"defaults": {"min": 0, "custom": {"lineWidth": 2}}, "overrides": []},
+     "options": {"legend": {"displayMode": "list", "placement": "bottom"}},
+     "targets": [{"refId": "A", "expr": "tollguard_calls_total", "legendFormat": "{{result}}"}]}
+  ]
+}

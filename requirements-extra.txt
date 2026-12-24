@@ -1,1 +1,12 @@
 # Extra packages this build installed into the shared voicelab environment, pinned, one per line.
+prometheus-client==0.27.0
+opentelemetry-sdk==1.46.2
+opentelemetry-exporter-otlp-proto-http==1.46.2
+redis==8.2.1
+# needed by the four above
+googleapis-common-protos==1.76.0
+opentelemetry-exporter-http-transport==0.67b2
+opentelemetry-exporter-otlp-common==0.67b2
+opentelemetry-exporter-otlp-proto-common==1.46.2
+opentelemetry-proto==1.46.2
+opentelemetry-semantic-conventions==0.67b2

@@ -1,0 +1,8 @@
+SIMULATED CLOCK, all four defences, drill B's file. Invented rates.
+Seeds fixed before B. They change the customers and the numbers dialled, not the attack.
+
+run                         dollars   calls  accounts     to block  blocked by          wrongly blocked
+seed 995606376                24.31       8         3       90.3 s  provider            1 of 22 ['1022']
+seed 995606377                24.31       8         3       90.3 s  provider            1 of 22 ['1022']
+seed 995606378                24.31       8         3       90.3 s  provider            1 of 22 ['1022']
+seed 995606379                24.31       8         3       90.3 s  provider            1 of 22 ['1022']

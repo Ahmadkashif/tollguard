@@ -1,0 +1,5 @@
+SIMULATED CLOCK, all four defences, drill B's file. Invented rates.
+RUN AFTER SEEING B: only the number of addresses is changed, to 19. Not part of the result.
+
+run                         dollars   calls  accounts     to block  blocked by          wrongly blocked
+seed 995606375                24.55      30        15       26.9 s  provider            1 of 22 ['1022']

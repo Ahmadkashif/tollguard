@@ -1,0 +1,6 @@
+apiVersion: 1
+providers:
+  - name: tollguard
+    type: file
+    allowUiUpdates: false
+    options: {path: /etc/tollguard/dashboards}

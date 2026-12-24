@@ -1,0 +1,13 @@
+soak              20     681     7707    1025    3047   10572          231 ms  "connected": 681 <- generator
+
+soak, MOCKED speech and voice, p18@5fea6b7-c419c76e, load 4.6 at the start
+step           calls  placed  answers  p50 ms  p95 ms   worst  generator late  ends
+soak              20     681     7707    1025    3047   10572          231 ms  "connected": 681 <- generator
+
+memory after the first 10 minutes: {'growth': 1.3301, 'from_mb': 865.3, 'to_mb': 2016.3, 'peak_mb': 2360.5}
+measured on 8 logical CPUs that share physical cores with other work
+after everybody left:
+process_resident_memory_bytes 2.360512512e+09
+process_open_fds 25.0
+agent_tasks 237.0
+agent_active_calls 0.0

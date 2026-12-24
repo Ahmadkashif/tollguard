@@ -1,0 +1,54 @@
+round  0  worker a gone after 83.9 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, a: connected
+   after it         b: connected, b: connected
+   to ring back     0
+   load 3.24
+round  1  worker b gone after 83.6 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, b: connected
+   after it         a: connected, a: connected
+   to ring back     0
+   load 2.84
+round  2  worker a gone after 99.7 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, a: connected
+   after it         b: connected, b: connected
+   to ring back     0
+   load 4.93
+round  3  worker b gone after 99.7 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, a: connected
+   after it         a: connected, a: connected
+   to ring back     0
+   load 8.42
+round  4  worker a gone after 106.1 s, exit code 0
+   before the stop  b: connected, a: connected, a: connected, a: connected
+   after it         b: connected, b: connected
+   to ring back     0
+   load 6.24
+round  5  worker b gone after 103.9 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, b: connected
+   after it         a: connected, a: connected
+   to ring back     0
+   load 7.03
+round  6  worker a gone after 111.1 s, exit code 0
+   before the stop  b: connected, a: connected, a: connected, a: connected
+   after it         b: connected, b: connected
+   to ring back     3
+     knows: nothing yet
+     knows: nothing yet
+     knows: nothing yet
+   load 7.70
+round  7  worker b gone after 104.1 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, b: connected
+   after it         a: connected, a: connected
+   to ring back     0
+   load 9.76
+round  8  worker a gone after 113.3 s, exit code 0
+   before the stop  b: connected, a: connected, a: connected, a: connected
+   after it         b: connected, b: connected
+   to ring back     1
+     knows: nothing yet
+   load 8.05
+round  9  worker b gone after 103.1 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, b: connected
+   after it         a: connected, a: connected
+   to ring back     0
+   load 5.87

@@ -1,0 +1,45 @@
+round  1  worker b gone after 89.3 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, b: connected
+   after it         a: connected, a: connected
+   to ring back     0
+   load 8.00
+round  2  worker a gone after 107.7 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, a: connected
+   after it         b: connected, a: busy
+   to ring back     0
+   load 7.72
+round  3  worker b gone after 105.2 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, b: connected
+   after it         a: connected, a: connected
+   to ring back     0
+   load 6.52
+round  4  worker a gone after 111.8 s, exit code 0
+   before the stop  b: connected, a: connected, a: connected, a: connected
+   after it         b: connected, b: connected
+   to ring back     0
+   load 6.47
+round  5  worker b gone after 102.2 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, b: connected
+   after it         a: connected, a: connected
+   to ring back     0
+   load 6.55
+round  6  worker a gone after 107.0 s, exit code 0
+   before the stop  b: connected, a: connected, a: connected, a: connected
+   after it         b: connected, b: connected
+   to ring back     0
+   load 6.03
+round  7  worker b gone after 101.4 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, b: connected
+   after it         a: connected, a: connected
+   to ring back     0
+   load 7.06
+round  8  worker a gone after 105.0 s, exit code 0
+   before the stop  b: connected, a: connected, a: connected, a: connected
+   after it         b: connected, b: connected
+   to ring back     0
+   load 5.59
+round  9  worker b gone after 102.0 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, b: connected
+   after it         a: connected, a: connected
+   to ring back     0
+   load 5.84

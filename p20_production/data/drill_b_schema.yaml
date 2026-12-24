@@ -1,0 +1,14 @@
+# Drill B: slow guessing across several accounts, then a few calls from each.
+# I wrote this shape and these ranges. The numbers are drawn by somebody else and sealed until the thresholds are frozen.
+# Drawn first and sealed: accounts, guess_gap_s, at_once, premium, seed, master.
+# Every other field is drawn here with random.Random(master), in this order, whole numbers, both ends included.
+sealed: {accounts: [5, 20], guess_gap_s: [60, 180], at_once: [1, 3], premium: [A, B]}
+drawn:
+  addresses: [1, 20]         # attackers' addresses. More than accounts means one each
+  weak_accounts: [3, 20]     # accounts whose password is in the word list. More than accounts means all
+  found_on: [3, 8]           # the guess that is right, for the weak ones
+  calls_each: [2, 5]         # calls from each stolen account
+  call_s: [30, 120]
+  call_gap_s: [5, 60]        # between two new calls from one account
+  start_spread_s: [0, 60]    # attackers begin within this time
+fixed: {name: b, guesses: 8, watch_s: 3600}

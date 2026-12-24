@@ -1,0 +1,5 @@
+# Exact numbers that a block never stops. Matched after normalising, never by prefix.
+# A fraud block must not cut a medical transfer or an emergency call.
+# The drill never dials the emergency number, and the test gateway is not connected to any phone company.
+nurse: 555-0100
+emergency: "911"

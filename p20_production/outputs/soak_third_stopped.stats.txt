@@ -1,0 +1,16 @@
+load 6.13, 10090 MB available, 11:07:48
+p20-tollguard-load-run-dc7d4e49743b 17.28% 126MiB / 700MiB
+p20-tollguard-agent-1 52.65% 838.9MiB / 2.441GiB
+p20-tollguard-front-1 0.17% 47.74MiB / 128MiB
+p20-tollguard-grafana-1 0.43% 134.8MiB / 512MiB
+p20-tollguard-registrar-1 29.58% 48.68MiB / 128MiB
+p20-tollguard-prometheus-1 0.25% 46.85MiB / 320MiB
+p20-tollguard-jaeger-1 0.05% 14.46MiB / 256MiB
+p20-tollguard-redis-1 0.20% 6.906MiB / 64MiB
+load 6.07, 10517 MB available, 11:22:50
+p20-tollguard-front-1 65.88% 48.22MiB / 128MiB
+p20-tollguard-grafana-1 0.52% 132.9MiB / 512MiB
+p20-tollguard-registrar-1 0.46% 51.35MiB / 128MiB
+p20-tollguard-prometheus-1 0.24% 53.65MiB / 320MiB
+p20-tollguard-jaeger-1 0.08% 15.9MiB / 256MiB
+p20-tollguard-redis-1 0.96% 8.145MiB / 64MiB

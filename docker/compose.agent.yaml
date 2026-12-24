@@ -1,0 +1,90 @@
+# The voice agent, added to compose.yaml: docker compose -f compose.yaml -f compose.agent.yaml
+# The packages and the shared data are mounted read-only. Nothing else from the home folder is visible.
+x-code: &code
+  - ../p20_production:/work/p20/p20_production:ro
+  - ../p20_production/outputs:/work/p20/p20_production/outputs:rw
+  - ../../p18-warmpass/p18_phoneagent:/work/p18/p18_phoneagent:ro
+  - ../../p16-lockline/p16_agent:/work/p16/p16_agent:ro
+  - ../../p10-nightdesk/p10_clinicbrain:/work/p10/p10_clinicbrain:ro
+  - ../../p03-cutcue/p03_endpointer:/work/p03/p03_endpointer:ro
+  - ../../p01-toneline/p01_phoneline:/work/p01/p01_phoneline:ro
+  - ../../../voicelab/data:/work/p18/data:ro
+  - ../../../voicelab/data:/work/p16/data:ro
+  - ../../../voicelab/data:/work/p10/data:ro
+  - ../../../voicelab/data:/work/p03/data:ro
+  - book:/book:rw                          # one booking file for both workers, in memory, so a slot is never given twice
+
+x-limits: &limits
+  cpuset: "${CORES:-0-7}"
+  cpu_shares: 128
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  restart: "no"
+  logging: {driver: json-file, options: {max-size: 5m, max-file: "1"}}
+
+x-settings: &settings
+  ORT_DISABLE_TELEMETRY: "1"               # onnxruntime 1.31 reports to Microsoft unless told not to
+  AGENT_ADMIT: ${AGENT_ADMIT:-}
+  AGENT_MOCK: ${AGENT_MOCK:-}
+  AGENT_MOCK_S_PER_LETTER: ${AGENT_MOCK_S_PER_LETTER:-}
+  AGENT_CHAOS: ${AGENT_CHAOS:-}
+  AGENT_CENSUS: ${AGENT_CENSUS:-}
+  AGENT_CENSUS_MEMORY: ${AGENT_CENSUS_MEMORY:-}
+  AGENT_SHOW_EVENTS: ${AGENT_SHOW_EVENTS:-}
+  AGENT_THREADS: ${AGENT_THREADS:-}
+  AGENT_VOICE_TIMEOUT_S: ${AGENT_VOICE_TIMEOUT_S:-}
+  AGENT_BOOK: /book/callbacks.db
+  AGENT_REDIS: redis://redis:6379/0
+  AGENT_TRACES: http://jaeger:4318/v1/traces
+  OMP_NUM_THREADS: "4"
+  MKL_NUM_THREADS: "4"
+  OPENBLAS_NUM_THREADS: "4"
+
+x-worker: &worker
+  <<: *limits
+  image: p20-tollguard/agent:1
+  command: [python, -m, p20_production.agent.worker]
+  network_mode: service:front
+  volumes: *code
+  tmpfs: ["/tmp:size=64m,exec"]            # exec: the voice and the search unpack a library here
+  mem_limit: 2500m
+  stop_grace_period: 345s                  # longer than the longest call, so a stop never cuts anybody off
+  depends_on: {front: {condition: service_healthy}}
+
+services:
+  front:                                   # owns the network of everything below, so a dead worker takes nothing with it
+    <<: *limits
+    image: p20-tollguard/drill:1
+    command: [python, -m, p20_production.agent.front]
+    environment: {FRONT_REDIS: "redis://redis:6379/0", FRONT_WORKERS: "a=8100:8002,b=8101:8012"}
+    volumes: ["../p20_production:/work/p20/p20_production:ro"]
+    tmpfs: [/tmp:size=8m]
+    mem_limit: 128m
+    networks: [inside]
+    depends_on: {redis: {condition: service_healthy}}
+    healthcheck: {test: [CMD, python, -c, "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/health', timeout=2)"], interval: 5s, timeout: 4s, retries: 6}
+
+  agent:
+    <<: *worker
+    build: {context: ., dockerfile: agent.Dockerfile, target: agent}
+    environment: {<<: *settings, AGENT_NAME: a}
+    healthcheck: {test: [CMD, python, -c, "import urllib.request as u; u.urlopen('http://127.0.0.1:8002/health', timeout=2)"], interval: 10s, timeout: 4s, retries: 12, start_period: 60s}
+
+  agent-b:                                 # the second worker, for the drain and the crash drills. Mocks only: two real ones need too much memory
+    <<: *worker
+    profiles: [two]
+    environment: {<<: *settings, AGENT_NAME: b, AGENT_MOCK: "1", AGENT_MEDIA_PORT: "8101", AGENT_WEB_PORT: "8012"}
+    healthcheck: {test: [CMD, python, -c, "import urllib.request as u; u.urlopen('http://127.0.0.1:8012/health', timeout=2)"], interval: 10s, timeout: 4s, retries: 12, start_period: 60s}
+
+  load:                                    # the callers. They share the front's 127.0.0.1, because the phone side listens nowhere else
+    <<: *worker
+    profiles: [load]
+    environment: {ORT_DISABLE_TELEMETRY: "1", OMP_NUM_THREADS: "4", MKL_NUM_THREADS: "4", OPENBLAS_NUM_THREADS: "4"}
+    entrypoint: [python, -m]
+    command: [p20_production.load.run, baseline]
+    mem_limit: 700m
+
+volumes:
+  book:
+    driver_opts: {type: tmpfs, device: tmpfs, o: "size=4m,uid=1000,gid=1000"}

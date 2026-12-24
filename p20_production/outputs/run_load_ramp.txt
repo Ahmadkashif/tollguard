@@ -1,0 +1,19 @@
+load_ramp, real models, p18@5fea6b7-c419c76e, load 2.7 to 7.1 before the runs
+step           calls  placed  answers  p50 ms  p95 ms   worst  generator late  ends
+1 at once          1       4       49     907     958    1020            6 ms  "connected": 4 
+2 at once          2       2       25     905     986     999            4 ms  "connected": 2 
+3 at once          3       3       38     904     969    1000            5 ms  "connected": 3 
+5 at once          5       5       62     908     966    1130            6 ms  "connected": 5 
+8 at once          8       8      100     918     970    1099            7 ms  "connected": 8 
+12 at once        12      12      145     919    1015    1336            5 ms  "connected": 12 
+
+longest quiet stretch inside an answer, seen from the caller's phone
+   1 at once  p50   908 ms  p95   977 ms  worst 3098 ms
+   2 at once  p50   905 ms  p95   986 ms  worst 999 ms
+   3 at once  p50   911 ms  p95  1693 ms  worst 3096 ms
+   5 at once  p50   918 ms  p95  2391 ms  worst 3300 ms
+   8 at once  p50   930 ms  p95  3799 ms  worst 7039 ms
+  12 at once  p50   925 ms  p95  6834 ms  worst 7619 ms
+
+fits: 12 calls. no step failed
+measured on 8 logical CPUs that share physical cores with other work

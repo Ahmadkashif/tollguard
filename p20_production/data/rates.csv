@@ -1,0 +1,5 @@
+prefix,name,class,dollars_per_minute,note
+55501,ordinary,local,0.01,"invented, 23 Dec 2026"
++01,far away,abroad,0.15,"invented, 23 Dec 2026"
++07,premium A,abroad,0.90,"invented, 23 Dec 2026"
++08,premium B,abroad,3.00,"invented, 23 Dec 2026"

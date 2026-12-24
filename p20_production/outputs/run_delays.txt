@@ -1,0 +1,3 @@
+stt_ms    n  384  p10    264  p50    320  p90    420  worst   2060
+voice_ms  n   24  p10   1410  p50   1658  p90   2007  worst   2171
+24 sentences through Kokoro with 4 threads, load 5.4, 8 logical CPUs that share physical cores with other work

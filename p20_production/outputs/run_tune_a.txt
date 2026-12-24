@@ -1,0 +1,15 @@
+chosen                     dollars 10.012 to 10.012  seconds 67.75 to 67.75  customers blocked 0, limited 0 of 440
+lock_after 3               dollars 10.012 to 10.012  seconds 67.75 to 67.75  customers blocked 20, limited 0 of 440
+lock_after 4               dollars 10.012 to 10.012  seconds 67.75 to 67.75  customers blocked 0, limited 0 of 440
+lock_after 8               dollars 10.012 to 10.012  seconds 67.75 to 67.75  customers blocked 0, limited 0 of 440
+at_once 1                  dollars 10.000 to 10.000  seconds 200.00 to 200.00  customers blocked 0, limited 231 of 440
+at_once 2                  dollars 10.000 to 10.000  seconds 100.50 to 100.50  customers blocked 0, limited 37 of 440
+at_once 5                  dollars 10.000 to 10.000  seconds 42.00 to 42.00  customers blocked 0, limited 0 of 440
+calls_a_minute 2           dollars 10.000 to 10.000  seconds 87.00 to 87.00  customers blocked 0, limited 54 of 440
+calls_a_minute 3           dollars 10.012 to 10.012  seconds 67.75 to 67.75  customers blocked 0, limited 0 of 440
+calls_a_minute 4           dollars 10.012 to 10.012  seconds 67.75 to 67.75  customers blocked 0, limited 0 of 440
+calls_a_minute 10          dollars 10.012 to 10.012  seconds 67.75 to 67.75  customers blocked 0, limited 0 of 440
+spend_limit 1.0            dollars 1.012 to 1.012  seconds 7.75 to 7.75  customers blocked 0, limited 0 of 440
+spend_limit 2.0            dollars 2.025 to 2.025  seconds 14.50 to 14.50  customers blocked 0, limited 0 of 440
+spend_limit 5.0            dollars 5.025 to 5.025  seconds 34.50 to 34.50  customers blocked 0, limited 0 of 440
+spend_limit 20.0           dollars 20.025 to 20.025  seconds 134.50 to 134.50  customers blocked 0, limited 0 of 440

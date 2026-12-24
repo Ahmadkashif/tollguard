@@ -1,0 +1,25 @@
+   16.3 s  agent   (duration)
+   18.3 s  caller  How long has this been going on?
+   20.7 s  agent   (breathing)
+   22.6 s  caller  Is there any trouble breathing?
+   24.2 s  agent   (chest_pain)
+   25.9 s  caller  Is there any chest pain?
+   27.7 s  agent   (bleeding)
+   29.9 s  caller  Is there any bleeding that won't stop?
+   32.4 s  agent   (check_story)
+   36.4 s  agent   (check_story)
+   41.8 s  caller  I have: I twisted the ankle and it swollen, for 4 hours. Is that right?
+   44.3 s  agent   (birth_date)
+   46.3 s  caller  What is the patient's date of birth?
+   49.6 s  agent   (check_birth_date)
+   54.4 s  caller  I have: May 13, 1950. Is that right?
+   56.8 s  agent   (name)
+   60.7 s  caller  What is the patient's first and last name? Please spell the last name.
+   65.6 s  agent   (check_name)
+   73.3 s  caller  Let me check the name. Lena, L, E, N, A. Bostwick, B, O, S, T, W, I, C, K. Is that right?
+   75.7 s  agent   (use_caller_id)
+   78.6 s  caller  Is the number you're calling from the best one to call back?
+   80.6 s  agent   (transfer)
+   84.6 s  caller  Thank you. I'm connecting you to the nurse now. Please stay on the line.
+
+the call ended: connected, after 99.2 s. Waits for an answer: median 926 ms, worst 959 ms, on 8 logical CPUs that share physical cores with other work

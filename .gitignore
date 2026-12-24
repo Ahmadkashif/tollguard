@@ -17,3 +17,7 @@ checkpoints/
 runs/
 wandb/
 mlruns/
+
+# Made again by every demo and drill
+p20_production/outputs/demo_*
+p20_production/outputs/*.wav

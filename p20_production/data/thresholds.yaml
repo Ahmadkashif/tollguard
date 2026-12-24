@@ -1,0 +1,13 @@
+# The defences' settings. Looked at on drill A and on 440 made-up customers (outputs/run_tune_a.txt), then frozen.
+# lock_after: at 3, customers who mistype three times were locked out. 4, 5 and 8 locked nobody. 5 leaves some room.
+# at_once and calls_a_minute: 2 at once slowed 37 customers. 3 slowed nobody. 3 a minute was already enough, so 6 leaves room.
+# spend_limit: a choice, not a result. The loss follows it almost exactly.
+# provider_limit: added by thinking about many accounts that each stay under their own limit. 2.5 times one account's limit.
+#   It is not tuned. Its price is known: it also stops an honest customer's call abroad.
+lock_after: 5                # failed logins
+lock_window_s: 300           # within this time
+lock_s: 900                  # how long the lock holds
+calls_a_minute: 6            # new calls, per account
+at_once: 3                   # calls in progress, per account
+spend_limit: 10.0            # dollars in 24 hours, per account
+provider_limit: 25.0         # dollars in 24 hours on calls abroad, all accounts together

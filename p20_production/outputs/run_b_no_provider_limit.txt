@@ -1,0 +1,7 @@
+In containers. The block comes from the gateway. Load after 11.8
+
+Drill b, seed 995606375, defences: lockout, limits, alarm. Invented rates. Load 10.5 on 8 logical CPUs that share physical cores with other work
+  dollars before the block           30.03   in 12 calls from 3 stolen accounts, 0 never blocked by their own limit
+  first fraudulent call to block       111.88 s
+  guesses 137, refused by a lock 88, before the first lock 39
+  normal customers blocked by mistake: 0 of 22 . Slowed by a call limit: 0

@@ -1,0 +1,8 @@
+recovery, MOCKED speech and voice, p18@5fea6b7-c419c76e, load 2.7 at the start
+step           calls  placed  answers  p50 ms  p95 ms   worst  generator late  ends
+1 call             1       1       11     885     940     947            7 ms  "connected": 1 
+measured on 8 logical CPUs that share physical cores with other work
+after everybody left:
+process_open_fds 84.0
+agent_tasks 5.0
+agent_active_calls 0.0

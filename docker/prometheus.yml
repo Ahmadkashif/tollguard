@@ -1,0 +1,9 @@
+# Read every 5 s. Slower than the guard's own check, on purpose: the dashboard shows, the gateway blocks.
+global:
+  scrape_interval: 5s
+  scrape_timeout: 4s
+scrape_configs:
+  - job_name: registrar
+    static_configs: [{targets: ["registrar:8001"]}]
+  - job_name: agent
+    static_configs: [{targets: ["front:8002", "front:8012"]}]
