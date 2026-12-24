@@ -1,0 +1,15 @@
+load_recovery_mock and load_stress_mock, MOCKED speech and voice, p18@5fea6b7-c419c76e, load 2.7 to 5.4 before the runs
+step           calls  placed  answers  p50 ms  p95 ms   worst  generator late  ends
+1 at once          1       1       11     885     940     947            7 ms  "connected": 1 
+50 at once        50      50      564    1072    1288    2701           14 ms  "connected": 50 
+100 at once      100     100      477   11002   13206   13881           24 ms  "ended": 89, "time limit": 11 
+200 at once      200     200      116   20932   22830   25041           32 ms  "failed": 58, "dropped": 13, "time limit": 129 
+
+longest quiet stretch inside an answer, seen from the caller's phone
+   1 at once  p50   886 ms  p95   954 ms  worst 960 ms
+  50 at once  p50  1095 ms  p95  1637 ms  worst 3320 ms
+ 100 at once  p50 11134 ms  p95 18324 ms  worst 22620 ms
+ 200 at once  p50 21486 ms  p95 30647 ms  worst 33680 ms
+
+fits: 50 calls. at 100 calls: p95 over 1.5 times the baseline
+measured on 8 logical CPUs that share physical cores with other work

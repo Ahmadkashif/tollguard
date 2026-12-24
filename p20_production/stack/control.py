@@ -16,14 +16,18 @@ import time
 
 from p20_production import HOST, OUTPUT_DIR, PACKAGE_DIR
 
-COMPOSE = PACKAGE_DIR.parent / "docker" / "compose.yaml"
+DOCKER = PACKAGE_DIR.parent / "docker"
+COMPOSE = DOCKER / "compose.yaml"
+AGENT = DOCKER / "compose.agent.yaml"
 WATCHERS = ("prometheus", "grafana", "jaeger")
 PORTS = {"GRAFANA_PORT": 3020, "PROMETHEUS_PORT": 9020, "JAEGER_PORT": 16020}
 NEED_MB = 4000          # this stack's peak, about 1 GB without the agent, plus 3 GB left for the others
+AGENT_MB = 2500         # the agent's own limit in compose.agent.yaml
+LOAD_MB = 700           # the callers' limit
 
 
 def compose(*args: str, env: dict | None = None, quiet: bool = True, check: bool = True) -> str:
-    done = subprocess.run(["docker", "compose", "-f", str(COMPOSE), *args], env=os.environ | (env or {}), text=True, capture_output=quiet)
+    done = subprocess.run(["docker", "compose", "-f", str(COMPOSE), "-f", str(AGENT), *args], env=os.environ | (env or {}), text=True, capture_output=quiet)
     if check and done.returncode:
         raise SystemExit(f"docker compose {args[0]} failed:\n{(done.stderr or '')[-1500:]}")
     return done.stdout or ""
@@ -52,6 +56,24 @@ def up(env: dict | None = None) -> None:
     if not running():
         check_room()
     compose("up", "-d", "--wait", "redis", "registrar", *WATCHERS, env=env)
+
+
+def agent_up(mock: bool = False, admit: int | None = None, two: bool = False, env: dict | None = None) -> None:
+    """The agent beside the other containers. The memory check comes first, because its models are the largest thing here."""
+    if two and not mock:
+        raise SystemExit("two workers run with mocks only: two real ones need too much memory")
+    settings = {"AGENT_MOCK": "1" if mock else "", "AGENT_ADMIT": str(admit or ""), "AGENT_SHOW_EVENTS": "1"} | (env or {})
+    need = AGENT_MB + LOAD_MB + (3000 if running() else NEED_MB)
+    if "agent" not in running() and free_mb() < need:
+        raise SystemExit(f"{free_mb()} MB of memory is available and the agent needs {need}. Nothing was started")
+    up()
+    compose("up", "-d", "--wait", "front")
+    compose("--profile", "two", "up", "-d", "--wait", "--force-recreate", "--no-deps", "agent", *(["agent-b"] if two else []), env=settings)      # always today's code
+
+
+def load(program: str, *args: str, quiet: bool = True) -> str:
+    """The callers, next to the agent. Returns what they printed, or prints it as it comes."""
+    return compose("run", "--rm", "--no-deps", "-T", "load", f"p20_production.load.{program}", *args, quiet=quiet)
 
 
 def down() -> None:

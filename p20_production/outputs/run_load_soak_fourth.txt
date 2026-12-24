@@ -1,0 +1,20 @@
+soak              20     721     7980     917    1966    9846          101 ms  "failed": 6, "dropped": 1, "connected": 707, "time limit": 7 <- generator
+
+soak, MOCKED speech and voice, p18@5fea6b7-c419c76e, load 23.8 at the start
+step           calls  placed  answers  p50 ms  p95 ms   worst  generator late  ends
+soak              20     721     7980     917    1966    9846          101 ms  "failed": 6, "dropped": 1, "connected": 707, "time limit": 7 <- generator
+
+memory after the first 10 minutes: {'growth': 0.1421, 'from_mb': 969.8, 'to_mb': 1107.7, 'peak_mb': 1358.6}
+measured on 8 logical CPUs that share physical cores with other work
+after everybody left:
+process_resident_memory_bytes 1.244360704e+09
+process_open_fds 26.0
+agent_tasks 5.0
+agent_tasks_by_kind{kind="RequestResponseCycle.run_asgi"} 1.0
+agent_tasks_by_kind{kind="serve > Event.wait"} 1.0
+agent_tasks_by_kind{kind="Server.serve > Server._serve > Server.main_loop > sleep"} 2.0
+agent_tasks_by_kind{kind="Worker.watch_loop > sleep"} 1.0
+agent_active_calls 0.0
+agent_calls_total{outcome="failed"} 7.0
+agent_calls_total{outcome="connected"} 707.0
+agent_stream_errors_total{kind="dropped send, ClientDisconnected"} 228.0

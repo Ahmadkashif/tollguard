@@ -1,0 +1,50 @@
+
+Drill a runs for 4 minutes. Watch the money at http://127.0.0.1:3020
+
+    0.8 s  locked   account 2001
+    0.8 s  locked   address 127.0.0.11
+   15.0 s  login    2002
+   15.0 s  call     2002
+   16.0 s  call     2002
+   17.0 s  call     2002
+   82.8 s  blocked  account 2002
+
+Drill a, seed 20, defences: lockout, limits, alarm, provider. Invented rates. Load 1.4 on 8 logical CPUs that share physical cores with other work
+  dollars before the block           10.01   in 3 calls from 1 stolen accounts, 0 never blocked by their own limit
+  first fraudulent call to block        67.75 s
+  over the 10 dollar limit by        0.0115
+  guesses 61, refused by a lock 55, before the first lock 5
+  normal customers blocked by mistake: 0 of 22 . Slowed by a call limit: 0
+
+Now the clinic's phone line. Getting the models ready...
+ Container p20-tollguard-load-run-5357948d65f4 Creating 
+ Container p20-tollguard-load-run-5357948d65f4 Created 
+   17.3 s  agent   (duration)
+   19.3 s  caller  How long has this been going on?
+   21.7 s  agent   (breathing)
+   23.6 s  caller  Is there any trouble breathing?
+   25.2 s  agent   (chest_pain)
+   26.9 s  caller  Is there any chest pain?
+   28.7 s  agent   (bleeding)
+   30.8 s  caller  Is there any bleeding that won't stop?
+   33.4 s  agent   (check_story)
+   37.2 s  agent   (check_story)
+   42.6 s  caller  I have: I twisted the ankle and it swollen, for 4 hours. Is that right?
+   45.1 s  agent   (birth_date)
+   47.1 s  caller  What is the patient's date of birth?
+   50.4 s  agent   (check_birth_date)
+   55.2 s  caller  I have: May 13, 1950. Is that right?
+   57.6 s  agent   (name)
+   61.5 s  caller  What is the patient's first and last name? Please spell the last name.
+   66.4 s  agent   (check_name)
+   74.1 s  caller  Let me check the name. Lena, L, E, N, A. Bostwick, B, O, S, T, W, I, C, K. Is that right?
+   76.5 s  agent   (use_caller_id)
+   79.4 s  caller  Is the number you're calling from the best one to call back?
+   81.3 s  agent   (transfer)
+   85.3 s  caller  Thank you. I'm connecting you to the nurse now. Please stay on the line.
+
+the call ended: connected, after 100.0 s. Waits for an answer: median 918 ms, worst 943 ms, on 8 logical CPUs that share physical cores with other work
+the caller's phone: p20_production/outputs/demo_caller.wav
+the nurse's phone: p20_production/outputs/demo_nurse.wav
+
+The containers stay up: http://127.0.0.1:3020. Stop them with ./vl -m p20_production down

@@ -1,0 +1,6 @@
+Thu Dec 24 10:42:26 PKT 2026
+10593 MB available, load 10.32
+the agent is up beside: agent, front, grafana, jaeger, prometheus, redis, registrar
+soak              20      66      694    2340   11704   27415           99 ms  "connected": 60, "failed": 6 <- generator
+load 9.27
+load 13.27

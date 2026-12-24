@@ -6,4 +6,4 @@ scrape_configs:
   - job_name: registrar
     static_configs: [{targets: ["registrar:8001"]}]
   - job_name: agent
-    static_configs: [{targets: ["agent:8002"]}]
+    static_configs: [{targets: ["front:8002", "front:8012"]}]

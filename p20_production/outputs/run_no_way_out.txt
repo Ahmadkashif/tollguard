@@ -13,3 +13,6 @@ grafana     8.8.8.8:53      no way out: timed out
 jaeger      1.1.1.1:443     no way out: timed out
 jaeger      1.1.1.1:80      no way out: timed out
 jaeger      8.8.8.8:53      no way out: timed out
+front       1.1.1.1:443     no way out: [Errno 101] Network is unreachable
+front       1.1.1.1:80      no way out: [Errno 101] Network is unreachable
+front       8.8.8.8:53      no way out: [Errno 101] Network is unreachable

@@ -35,7 +35,8 @@ def _try(service: str, address: str) -> str:
 
 
 def test_no_container_reaches_the_outside():
-    rows = [(service, address, _try(service, address)) for service in FIVE for address in OUTSIDE]
+    every = FIVE + (("front",) if "front" in running() else ())             # the agent and the callers live in its network
+    rows = [(service, address, _try(service, address)) for service in every for address in OUTSIDE]
     (OUTPUT_DIR / "run_no_way_out.txt").write_text("".join(f"{s:<12}{a:<16}{r}\n" for s, a, r in rows))
     assert all(r.startswith("no way out") for _, _, r in rows), rows
 

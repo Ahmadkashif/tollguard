@@ -1,0 +1,50 @@
+round  0  worker a gone after 85.4 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, a: connected
+   after it         b: connected, b: connected
+   to ring back     0
+   load 4.23
+round  1  worker b gone after 86.3 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, b: connected
+   after it         a: connected, a: connected
+   to ring back     0
+   load 6.01
+round  2  worker a gone after 100.5 s, exit code 0
+   before the stop  b: connected, a: connected, a: connected, a: connected
+   after it         b: connected, b: connected
+   to ring back     0
+   load 4.78
+round  3  worker b gone after 101.4 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, a: connected
+   after it         a: connected, a: connected
+   to ring back     0
+   load 3.30
+round  4  worker a gone after 100.1 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, a: connected
+   after it         b: connected, b: connected
+   to ring back     0
+   load 3.56
+round  5  worker b gone after 102.3 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, b: connected
+   after it         a: connected, a: connected
+   to ring back     0
+   load 4.20
+round  6  worker a gone after 101.7 s, exit code 0
+   before the stop  b: connected, a: connected, a: connected, a: connected
+   after it         b: connected, b: connected
+   to ring back     0
+   load 5.18
+round  7  worker b gone after 102.3 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, b: connected
+   after it         a: connected, a: connected
+   to ring back     0
+   load 3.63
+round  8  worker a gone after 100.4 s, exit code 0
+   before the stop  b: connected, a: connected, a: connected, a: connected
+   after it         b: connected, b: connected
+   to ring back     0
+   load 4.15
+round  9  worker b gone after 101.9 s, exit code 0
+   before the stop  b: connected, a: connected, b: connected, a: connected
+   after it         a: connected, a: connected
+   to ring back     0
+   load 3.95

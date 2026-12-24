@@ -1,0 +1,18 @@
+CRASH, MOCKED speech and voice, two workers, 4 calls when it happens and 2 new ones after it
+round  0  worker a gone after 0.1 s, exit code 137
+   before the stop  b: connected, a: dropped, b: connected, a: dropped
+   after it         b: connected, b: connected
+   to ring back     2
+     knows: breathing, chest_pain, duration, symptom
+     knows: breathing, chest_pain, duration, symptom
+on 8 logical CPUs that share physical cores with other work
+   load 3.50
+CRASH, MOCKED speech and voice, two workers, 4 calls when it happens and 2 new ones after it
+round  1  worker b gone after 0.1 s, exit code 137
+   before the stop  b: dropped, a: connected, b: dropped, a: connected
+   after it         a: connected, a: connected
+   to ring back     2
+     knows: bleeding, breathing, chest_pain, duration, symptom
+     knows: bleeding, breathing, chest_pain, duration, symptom
+on 8 logical CPUs that share physical cores with other work
+   load 5.37

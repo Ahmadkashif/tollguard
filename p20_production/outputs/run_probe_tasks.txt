@@ -1,0 +1,11 @@
+the agent is up beside: agent, front, grafana, jaeger, prometheus, redis, registrar
+soak              20      44      350    7542   12605   15777           62 ms  "failed": 4, "ended": 38, "connected": 2 <- generator
+after everybody left
+agent_tasks 25.0
+agent_tasks_by_kind{kind="Event.wait"} 19.0
+agent_tasks_by_kind{kind="watch > sleep"} 1.0
+agent_tasks_by_kind{kind="Server.serve > Server._serve > Server.main_loop > sleep"} 2.0
+agent_tasks_by_kind{kind="Worker.watch_loop > sleep"} 1.0
+agent_tasks_by_kind{kind="RequestResponseCycle.run_asgi"} 1.0
+agent_tasks_by_kind{kind="serve > Event.wait"} 1.0
+agent_active_calls 0.0

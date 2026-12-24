@@ -1,0 +1,11 @@
+load_spike_mock, MOCKED speech and voice, p18@5fea6b7-c419c76e, load 3.8 to 4.0 before the runs
+step           calls  placed  answers  p50 ms  p95 ms   worst  generator late  ends
+10 at once        10      10      112     885     938     977            8 ms  "connected": 10 
+100 at once      100     100      384   11522   14416   15817           54 ms  "dropped": 1, "ended": 90, "time limit": 9 <- generator
+
+longest quiet stretch inside an answer, seen from the caller's phone
+  10 at once  p50   890 ms  p95  1228 ms  worst 2600 ms
+ 100 at once  p50 11543 ms  p95 14641 ms  worst 21220 ms
+
+fits: 10 calls. at 100 calls the generator fell behind, so the agent's own limit is not known
+measured on 8 logical CPUs that share physical cores with other work

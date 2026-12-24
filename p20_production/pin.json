@@ -1,0 +1,27 @@
+{
+ "p18_phoneagent": {
+  "repo": "p18-warmpass",
+  "commit": "5fea6b7",
+  "sha256": "2fe1bb42c3b46d81a6403683b0f09fb946eda295e50ba16a8180441729d9189e"
+ },
+ "p16_agent": {
+  "repo": "p16-lockline",
+  "commit": "cac4366",
+  "sha256": "4266a89f80a245943b7794c3cadfbede9eca482e2dbb0f9458fe2debfe72c03a"
+ },
+ "p10_clinicbrain": {
+  "repo": "p10-nightdesk",
+  "commit": "b177127",
+  "sha256": "6f4380a3e257a6ba14ba1ac574a43e3e182daee91cf09bdcde88e1dcca06c62e"
+ },
+ "p03_endpointer": {
+  "repo": "p03-cutcue",
+  "commit": "b747541",
+  "sha256": "e9bb7a375a4938e50082f7bbd9adfc166ba1252220a62ca0ba32a2b27ca9e7cf"
+ },
+ "p01_phoneline": {
+  "repo": "p01-toneline",
+  "commit": "16e53a2",
+  "sha256": "53c929942c16d7110df369399ab67542faa27bad7d084c188495e9aaf674db8a"
+ }
+}

@@ -1,0 +1,33 @@
+
+Now the clinic's phone line. Getting the models ready...
+ Container p20-tollguard-load-run-130c872c0b7a Creating 
+ Container p20-tollguard-load-run-130c872c0b7a Created 
+   17.5 s  agent   (duration)
+   19.6 s  caller  How long has this been going on?
+   22.0 s  agent   (breathing)
+   23.8 s  caller  Is there any trouble breathing?
+   25.5 s  agent   (chest_pain)
+   27.2 s  caller  Is there any chest pain?
+   29.0 s  agent   (bleeding)
+   31.1 s  caller  Is there any bleeding that won't stop?
+   33.7 s  agent   (check_story)
+   38.1 s  agent   (check_story)
+   44.1 s  caller  I have: I twisted the ankle and it swollen, for 4 hours. Is that right?
+   46.5 s  agent   (birth_date)
+   48.6 s  caller  What is the patient's date of birth?
+   51.9 s  agent   (check_birth_date)
+   56.7 s  caller  I have: May 13, 1950. Is that right?
+   59.1 s  agent   (name)
+   63.0 s  caller  What is the patient's first and last name? Please spell the last name.
+   67.9 s  agent   (check_name)
+   75.6 s  caller  Let me check the name. Lena, L, E, N, A. Bostwick, B, O, S, T, W, I, C, K. Is that right?
+   77.9 s  agent   (use_caller_id)
+   80.9 s  caller  Is the number you're calling from the best one to call back?
+   82.8 s  agent   (transfer)
+   86.8 s  caller  Thank you. I'm connecting you to the nurse now. Please stay on the line.
+
+the call ended: connected, after 101.4 s. Waits for an answer: median 916 ms, worst 959 ms, on 8 logical CPUs that share physical cores with other work
+the caller's phone: p20_production/outputs/demo_caller.wav
+the nurse's phone: p20_production/outputs/demo_nurse.wav
+
+The containers stay up: http://127.0.0.1:3020. Stop them with ./vl -m p20_production down

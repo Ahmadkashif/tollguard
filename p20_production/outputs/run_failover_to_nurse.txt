@@ -1,0 +1,2 @@
+round  0  error  longest silence before 999 ms, after 967 ms  call kept  sentences by {'main': 1.0, 'error': 2.0, 'skipped': 3.0}
+round  0  hang   longest silence before 999 ms, after 7159 ms  call kept  sentences by {'main': 1.0, 'skipped': 3.0, 'timeout': 2.0}

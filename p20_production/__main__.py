@@ -1,8 +1,11 @@
 """The command line. Every knob is a flag.
 
+    ./vl -m p20_production demo                      the drill on the dashboard, then one call to the nurse with sound
     ./vl -m p20_production drill --name a            the fraud drill, live, on this machine only
     ./vl -m p20_production drill --name a --defence none|lockout|limits|alarm|provider|all
     ./vl -m p20_production up | down                 the containers. Pages: Grafana 3020, Prometheus 9020, Jaeger 16020
+    ./vl -m p20_production agent                     P18's agent as a container beside them
+    ./vl -m p20_production load --phase baseline     scripted callers for that agent
     ./vl -m p20_production stack-drill --name a --block-by gateway|grafana   the drill in containers
     ./vl -m p20_production weekend                   the same code on a simulated clock, Friday to Monday
     ./vl -m p20_production finish-b --sealed <file>  make drill_b.yaml from the sealed values
@@ -82,6 +85,19 @@ def up(args) -> int:
     return 0
 
 
+def agent(args) -> int:
+    from p20_production.stack import control
+    control.agent_up(args.mock, args.admit, args.two, {"AGENT_CHAOS": "1"} if args.chaos else None)
+    print("the agent is up beside: " + ", ".join(control.running()))
+    return 0
+
+
+def load(args) -> int:
+    from p20_production.stack import control
+    print(control.load("run", args.phase, *(["--mock"] if args.mock else []), *(["--save", args.save] if args.save else []), *(["--steps", args.steps] if args.steps else [])), end="")
+    return 0
+
+
 def down(args) -> int:
     from p20_production.stack import control
     control.down()
@@ -105,6 +121,12 @@ def stack_drill(args) -> int:
     return 0
 
 
+def demo(args) -> int:
+    from p20_production import demo as show
+    show.run(drill=not args.skip_drill, call=not args.skip_call, name=args.name, sound=not args.no_sound, mock=args.mock)
+    return 0
+
+
 def finish_b(args) -> int:
     from p20_production.fraud.draw import write
     print(f"wrote {write(Path(args.sealed)).name}")
@@ -113,7 +135,7 @@ def finish_b(args) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser(prog="p20_production", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    commands = {"drill": drill, "weekend": weekend, "finish-b": finish_b, "up": up, "down": down, "stack-drill": stack_drill}
+    commands = {"demo": demo, "drill": drill, "weekend": weekend, "finish-b": finish_b, "up": up, "agent": agent, "load": load, "down": down, "stack-drill": stack_drill}
     parser.add_argument("command", choices=commands)
     parser.add_argument("--name", default="a", help="drill: a, or b once it is unsealed")
     parser.add_argument("--defence", default="all", help=f"none, all, or any of {', '.join(LAYERS)}, joined by commas")
@@ -132,6 +154,15 @@ def main() -> int:
     parser.add_argument("--hours", type=float, help="weekend: a shorter one")
     parser.add_argument("--sealed", help="finish-b: the sealed values")
     parser.add_argument("--save", help="add the result as a line to this file in outputs/")
+    parser.add_argument("--mock", action="store_true", help="agent, load: speech and voice are mocks with measured delays")
+    parser.add_argument("--two", action="store_true", help="agent: two workers behind the front, with --mock")
+    parser.add_argument("--chaos", action="store_true", help="agent: let the failover drill break the voice")
+    parser.add_argument("--admit", type=int, help="agent: calls at the same time before callers hear the busy sentence")
+    parser.add_argument("--phase", default="baseline", help="load: baseline, ramp, stress, spike, recovery or soak")
+    parser.add_argument("--steps", help="load: your own steps, such as 1,20,40")
+    parser.add_argument("--skip-drill", action="store_true", help="demo: only the call")
+    parser.add_argument("--skip-call", action="store_true", help="demo: only the fraud drill")
+    parser.add_argument("--no-sound", action="store_true", help="demo: don't play the recording")
     parser.add_argument("--quiet", action="store_true")
     args = parser.parse_args()
     return commands[args.command](args)

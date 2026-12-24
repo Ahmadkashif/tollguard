@@ -1,0 +1,9 @@
+after everybody left:
+process_resident_memory_bytes 9.75233024e+08
+process_open_fds 26.0
+agent_tasks 5.0
+agent_tasks_by_kind{kind="Worker.watch_loop > sleep"} 1.0
+agent_tasks_by_kind{kind="RequestResponseCycle.run_asgi"} 1.0
+agent_tasks_by_kind{kind="serve > Event.wait"} 1.0
+agent_tasks_by_kind{kind="Server.serve > Server._serve > Server.main_loop > sleep"} 2.0
+agent_active_calls 0.0
